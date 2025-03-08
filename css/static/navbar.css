@@ -1,0 +1,136 @@
+/* Navbar styling */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 1.5rem;
+    background: transparent;
+    z-index: 1000;
+    border-bottom: none;
+}
+
+/* Prevent body scrolling when nav is open */
+body.nav-open {
+    overflow: hidden;
+}
+
+/* Nav content container */
+.nav-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo styling */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s, text-shadow 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.logo:hover {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 0 0 20px rgba(255, 255, 255, 0.82);
+}
+
+/* Nav logo image */
+.nav-logo {
+    height: 30px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover .nav-logo {
+    transform: rotate(360deg);
+}
+
+/* Nav links container */
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Nav links styling */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+    padding: 0.5rem 0;
+}
+
+.nav-links a:hover {
+    color: #4b8aff;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+    padding: 0.5rem 0;
+    text-align: center;
+}
+
+/* Dropdown arrow */
+.dropdown > a::after {
+    content: '▼';
+    font-size: 0.7em;
+    margin-left: 0.5em;
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+/* Dropdown arrow animation when open */
+.dropdown.open > a::after {
+    transform: rotate(180deg);
+}
+
+/* Dropdown content */
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 200px;
+    background: rgba(26, 26, 46, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    padding: 0.5rem 0;
+    border: 1px solid transparent;
+}
+
+/* Dropdown content when open */
+.dropdown.open .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    border: 1px solid rgba(43, 58, 226, 0.1);
+}
+
+/* Dropdown links */
+.dropdown-content a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+    text-align: center;
+}
+
+/* Dropdown links hover effect */
+.dropdown-content a:hover {
+    background: rgba(43, 67, 226, 0.2);
+    color: #4b8aff;
+}

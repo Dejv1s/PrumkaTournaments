@@ -1,0 +1,116 @@
+/* Footer Styles */
+footer {
+    position: relative; /* Changed from absolute to relative */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0D0D12;
+    color: white;
+    padding: 4rem 6rem; /* Larger padding for a bigger footer */
+    box-sizing: border-box;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(119, 118, 118, 0.51); /* Add a thin line above the footer */
+}
+
+/* Footer Left Container */
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Space between logo and text */
+}
+
+/* Průmka Tournaments Logo */
+.footer-logo {
+    height: 150px; /* Adjust size as needed */
+    width: auto;
+}
+
+/* Container for PRŮMKA TOURNAMENTS and Hosted section */
+.footer-text-container {
+    display: flex;
+    flex-direction: column; /* Stack text vertically */
+    gap: 5px; /* Space between PRŮMKA TOURNAMENTS and Hosted section */
+}
+
+/* Hosted by section */
+.hosted-by {
+    display: flex;
+    align-items: center; /* Align Remardev logo and text horizontally */
+    gap: 5px; /* Space between logo and text */
+}
+
+/* Remardev logo */
+.remardev-logo {
+    height: 20px; /* Adjust size as needed */
+    width: auto;
+}
+
+/* Style for the "Hosted on Remardev.com" link */
+.footer-link {
+    color: white; /* Link color */
+    text-decoration: none; /* Remove underline */
+    font-size: 14px; /* Smaller font size */
+    transition: opacity 0.3s ease; /* Smooth hover effect */
+}
+
+.footer-link:hover {
+    opacity: 0.8; /* Slightly fade on hover */
+}
+
+
+.footer-logo {
+    height: 50px; /* Larger logo */
+    width: auto;
+}
+
+.footer-text {
+    font-size: 20px; /* Larger text */
+    font-weight: bold;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px; /* Space between text and icons */
+}
+
+.footer-icons {
+    display: flex;
+    gap: 20px; /* Space between icons */
+}
+
+.footer-icons a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px; /* Larger icons */
+    transition: color 0.3s ease;
+}
+
+.footer-icons a:hover {
+    opacity: 0.8;
+}
+
+/* Icon Colors */
+.footer-icons .instagram { color: #E1306C; } /* Instagram pink */
+.footer-icons .discord { color: #5865F2; } /* Discord blue */
+.footer-icons .twitch { color: #9146FF; } /* Twitch purple */
+
+.footer-icons .instagram:hover {
+    color: #e1306c;
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
+.footer-icons .discord:hover {
+    color: #6470f3;
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
+.footer-icons .twitch:hover {
+    color: #9146ff;
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
