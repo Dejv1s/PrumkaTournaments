@@ -30,31 +30,28 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-    // Touch events for touch devices
-    sponsorCards.addEventListener('touchstart', (e) => {
-        startX = e.touches[0].clientX;
+    // Function to handle drag start
+    function handleDragStart(clientX) {
+        startX = clientX;
         isDragging = true;
         sponsorCards.style.transition = 'none'; // Disable smooth transition during drag
         sponsorCards.style.cursor = 'grabbing'; // Change cursor to grabbing
-    });
+    }
 
-    sponsorCards.addEventListener('touchmove', (e) => {
+    // Function to handle dragging
+    function handleDragMove(clientX) {
         if (!isDragging) return;
-        const currentX = e.touches[0].clientX;
+        const currentX = clientX;
         const diff = startX - currentX;
-
-        // Prevent vertical scrolling
-        if (Math.abs(diff) > 10) {
-            e.preventDefault();
-        }
 
         // Move the carousel while dragging
         sponsorCards.style.transform = `translateX(${translateX - diff}px)`;
-    });
+    }
 
-    sponsorCards.addEventListener('touchend', (e) => {
+    // Function to handle drag end
+    function handleDragEnd(clientX) {
         if (!isDragging) return;
-        const endX = e.changedTouches[0].clientX;
+        const endX = clientX;
         const diff = startX - endX;
 
         if (diff > 50 && currentIndex < dots.length - 1) {
@@ -68,53 +65,47 @@ document.addEventListener('DOMContentLoaded', function () {
         moveCarousel(currentIndex);
         isDragging = false;
         sponsorCards.style.cursor = 'grab'; // Reset cursor to grab
+    }
+
+    // Touch events for touch devices
+    sponsorCards.addEventListener('touchstart', (e) => {
+        handleDragStart(e.touches[0].clientX);
+    });
+
+    sponsorCards.addEventListener('touchmove', (e) => {
+        handleDragMove(e.touches[0].clientX);
+    });
+
+    sponsorCards.addEventListener('touchend', (e) => {
+        handleDragEnd(e.changedTouches[0].clientX);
     });
 
     // Mouse events for desktop
     sponsorCards.addEventListener('mousedown', (e) => {
-        startX = e.clientX;
-        isDragging = true;
-        sponsorCards.style.transition = 'none'; // Disable smooth transition during drag
-        sponsorCards.style.cursor = 'grabbing'; // Change cursor to grabbing
+        handleDragStart(e.clientX);
     });
 
     sponsorCards.addEventListener('mousemove', (e) => {
-        if (!isDragging) return;
-        const currentX = e.clientX;
-        const diff = startX - currentX;
-
-        // Prevent text selection while dragging
-        if (Math.abs(diff) > 10) {
-            e.preventDefault();
-        }
-
-        // Move the carousel while dragging
-        sponsorCards.style.transform = `translateX(${translateX - diff}px)`;
+        handleDragMove(e.clientX);
     });
 
     sponsorCards.addEventListener('mouseup', (e) => {
-        if (!isDragging) return;
-        const endX = e.clientX;
-        const diff = startX - endX;
+        handleDragEnd(e.clientX);
+    });
 
-        if (diff > 50 && currentIndex < dots.length - 1) {
-            // Swipe left
-            currentIndex++;
-        } else if (diff < -50 && currentIndex > 0) {
-            // Swipe right
-            currentIndex--;
-        }
-
-        moveCarousel(currentIndex);
-        isDragging = false;
-        sponsorCards.style.cursor = 'grab'; // Reset cursor to grab
+    // Prevent image drag and text selection
+    const images = sponsorCards.querySelectorAll('img');
+    images.forEach((img) => {
+        img.addEventListener('dragstart', (e) => {
+            e.preventDefault();
+        });
     });
 
     // Optional: Auto-slide every 5 seconds
     setInterval(() => {
         currentIndex = (currentIndex + 1) % dots.length;
         moveCarousel(currentIndex);
-    }, 10000);
+    }, 5000);
 
     // Set initial cursor style
     sponsorCards.style.cursor = 'grab';

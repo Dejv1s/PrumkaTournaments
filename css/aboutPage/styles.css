@@ -107,7 +107,11 @@
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
     cursor: pointer;
 }
-
+.about-card:hover .card-icon {
+    color: #c9c9c9; /* Change icon color on hover */
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
 .card-icon {
     font-size: 2rem;
     margin-bottom: 1rem;
@@ -161,7 +165,11 @@
     margin-bottom: 1rem;
     color: #ffffff;
 }
-
+.team-card:hover .team-icon {
+        color: #c9c9c9; /* Change icon color on hover */
+        transform: scale(1.1); /* Slightly larger icon on hover */
+        transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
 .team-card h3 {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;

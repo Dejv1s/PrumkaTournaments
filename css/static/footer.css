@@ -13,6 +13,7 @@ footer {
     justify-content: space-between;
     align-items: center;
     border-top: 1px solid rgba(119, 118, 118, 0.51); /* Add a thin line above the footer */
+    font-weight: 700;
 }
 
 /* Footer Left Container */
@@ -26,6 +27,11 @@ footer {
 .footer-logo {
     height: 150px; /* Adjust size as needed */
     width: auto;
+    transition: transform 0.3s ease;
+}
+.footer-logo:hover {
+    transform: rotate(360deg); /* Rotate on hover */
+    cursor: pointer; /* Show pointer cursor on hover */
 }
 
 /* Container for PRŮMKA TOURNAMENTS and Hosted section */
@@ -65,7 +71,6 @@ footer {
     height: 50px; /* Larger logo */
     width: auto;
 }
-
 .footer-text {
     font-size: 20px; /* Larger text */
     font-weight: bold;
@@ -113,4 +118,49 @@ footer {
     color: #9146ff;
     transform: scale(1.1); /* Slightly larger icon on hover */
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
+
+/* Responsive Footer Styles */
+@media (max-width: 768px) {
+    footer {
+        flex-direction: column; /* Stack footer content vertically */
+        align-items: center; /* Center-align content */
+        text-align: center; /* Center text */
+        padding: 2rem 1rem; /* Reduce padding for mobile */
+    }
+
+    .footer-left {
+        flex-direction: column; /* Stack logo and text vertically */
+        align-items: center; /* Center-align content */
+        gap: 10px; /* Reduce gap between logo and text */
+    }
+
+    .footer-logo {
+        height: 100px; /* Smaller logo for mobile */
+    }
+
+    .footer-text-container {
+        align-items: center; /* Center-align text */
+    }
+
+    .hosted-by {
+        justify-content: center; /* Center-align hosted by section */
+    }
+
+    .footer-right {
+        align-items: center; /* Center-align icons */
+        margin-top: 1.5rem; /* Add space between left and right sections */
+    }
+
+    .footer-icons {
+        justify-content: center; /* Center-align icons */
+    }
+
+    .footer-icons a {
+        font-size: 20px; /* Slightly smaller icons for mobile */
+    }
+
+    .footer-text {
+        font-size: 18px; /* Slightly smaller text for mobile */
+    }
 }

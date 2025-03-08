@@ -110,9 +110,14 @@
 .card-icon {
     font-size: 2rem;
     margin-bottom: 1rem;
-    color: #5865F2; /* Discord blue for icons */
+    color: #4b8aff; /* Icon color */
 }
 
+.contact-card:hover .card-icon {
+    transform: scale(1.1);
+    color: #3168d0;
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
 .contact-card h3 {
     font-size: 1.5rem;
     margin-bottom: 1rem;
@@ -142,7 +147,11 @@
 .discord-card .card-icon {
     color: #5865F2; /* Discord blue for icon */
 }
-
+.discord-card:hover .card-icon {
+    color: #6470f3; /* Slightly darker blue on hover */
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
 .discord-card h3 {
     color: #5865F2; /* Discord blue for title */
 }

@@ -18,7 +18,7 @@
 /* Hero content */
 .hero-content {
     max-width: 1500px;
-    margin-left: 13%;
+    margin: 0 auto;
     padding: 2rem;
     position: relative;
     z-index: 2;
@@ -44,7 +44,6 @@
     filter: brightness(0.5) blur(5px);
     background-image: url("/images/backgrounds/HomePage/headerBackground.jpg");
     z-index: 1;
-
 }
 
 .logo-container {
@@ -89,6 +88,7 @@
 .hero-text p b {
     color: #4b8aff;
 }
+
 /* Hero CTA Section */
 .hero-cta {
     flex: 1;
@@ -121,7 +121,7 @@
 
 /* CTA Button Styling */
 .cta-button {
-    background-color: #5865F2; /* Discord's brand color */
+    background-color: #5865f2; /* Discord's brand color */
     color: white;
     padding: 0.75rem 1.5rem;
     border-radius: 8px;
@@ -133,7 +133,7 @@
 }
 
 .cta-button:hover {
-    background-color: #4752C4; /* Slightly darker Discord color on hover */
+    background-color: #4752c4; /* Slightly darker Discord color on hover */
     transform: translateY(-2px); /* Slight lift effect */
 }
 
@@ -146,6 +146,7 @@
     font-size: 0.9rem;
     opacity: 0.8;
 }
+
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -154,6 +155,7 @@
         opacity: 1;
     }
 }
+
 @keyframes breath {
     0% {
         transform: scale(1);
@@ -165,6 +167,7 @@
         transform: scale(1);
     }
 }
+
 .scroll-indicator {
     position: absolute;
     bottom: 2rem;
@@ -220,16 +223,11 @@
     }
 }
 
-/* Show only on desktop */
-@media (min-width: 769px) {
-    .scroll-indicator {
-        display: flex;
-    }
-}
+
 /* New Generation Section */
 .new-generation {
     padding: 5rem 2rem;
-    background-color: #08080C;
+    background-color: #08080c;
     color: white;
 }
 
@@ -240,6 +238,7 @@
     align-items: flex-start;
     gap: 4rem;
 }
+
 
 .new-generation-logo {
     flex: 0 0 auto;
@@ -268,12 +267,14 @@
     color: white;
 }
 
+
 /* Cards */
 .cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr); /* 2 columns */
     gap: 2rem;
 }
+
 
 .card {
     background: rgba(31, 31, 31, 0.23); /* Transparent white background */
@@ -288,12 +289,19 @@
 .card:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
 }
 
 .card-icon {
     font-size: 2rem; /* Icon size */
     color: #4b8aff; /* Icon color */
     margin-bottom: 1rem;
+}
+
+.card:hover .card-icon {
+    color: #4b8aff;
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 
 .card h3 {
@@ -306,7 +314,6 @@
     font-size: 1rem;
     color: #b8b8b8;
 }
-
 
 /* Socials Section */
 .socials {
@@ -355,6 +362,7 @@
     flex-wrap: wrap; /* Wrap cards on smaller screens */
 }
 
+
 .social-card {
     background: rgba(31, 31, 31, 0.23); /* Transparent background */
     backdrop-filter: blur(10px); /* Blur effect */
@@ -378,22 +386,39 @@
 .social-icon {
     font-size: 3rem; /* Icon size */
     margin-bottom: 1rem;
-    color: #4b8aff; /* Default icon color */
 }
 
 /* Discord Icon Color */
 .social-card .fa-discord {
-    color: #5865F2; /* Discord's brand color */
+    color: #5865f2; /* Discord's brand color */
 }
 
 /* Instagram Icon Color */
 .social-card .fa-instagram {
-    color: #E1306C; /* Instagram's brand color */
+    color: #e1306c; /* Instagram's brand color */
 }
 
 /* Twitch Icon Color */
 .social-card .fa-twitch {
-    color: #9146FF; /* Twitch's brand color */
+    color: #9146ff; /* Twitch's brand color */
+}
+
+.social-card:hover .fa-discord {
+    color: #6470f3;
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
+
+.social-card:hover .fa-instagram {
+    color: #e1306c;
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
+
+.social-card:hover .fa-twitch {
+    color: #9146ff;
+    transform: scale(1.1); /* Slightly larger icon on hover */
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 
 .social-card h3 {
@@ -409,7 +434,7 @@
 /* Sponsors Section */
 .sponsors {
     padding: 5rem 2rem;
-    background-color: #08080C;
+    background-color: #08080c;
     color: white;
     text-align: center;
 }
@@ -431,6 +456,7 @@
     color: #b8b8b8;
 }
 
+
 /* Sponsor Carousel */
 .sponsor-carousel {
     position: relative;
@@ -448,7 +474,9 @@
     justify-content: space-around;
     padding: 1rem;
     box-sizing: border-box;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
 }
+
 
 .sponsor-card {
     flex: 0 0 30%; /* Each card takes 30% of the group width */
@@ -482,6 +510,7 @@
     margin-bottom: 1rem;
 }
 
+
 /* Carousel Dots */
 .carousel-dots {
     display: flex;
@@ -502,7 +531,4 @@
 .dot.active {
     background-color: #4b8aff; /* Active dot color */
 }
-
-
-
 
