@@ -100,8 +100,9 @@
 /* Download Button for Mobile */
 .download-button {
     display: none;
-    margin-top: 2rem;
+    margin-top: 2rem; /* Ensure this is applied */
 }
+
 
 .download-button a {
     background-color: #1e1e1e;
@@ -113,10 +114,10 @@
     transition: background-color 0.3s ease;
 }
 
+
 .download-button a:hover {
     background-color: #333;
 }
-
 /* Responsive Design */
 @media (max-width: 768px) {
     .pdf-container {
@@ -125,9 +126,10 @@
 
     .download-button {
         display: block;
+        margin-top: 2rem; /* Ensure this is applied on mobile */
+        margin-bottom: 2rem; /* Add margin bottom for mobile */
     }
 }
-
 
 /* Animations */
 @keyframes fadeIn {
@@ -136,5 +138,63 @@
     }
     to {
         opacity: 1;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    /* Header Background */
+    .header-background {
+        min-height: 50vh; /* Reduce height for mobile */
+    }
+
+    /* Hero Section */
+    .hero h1 {
+        font-size: 2.5rem; /* Smaller font size for mobile */
+        margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem; /* Smaller font size for mobile */
+        margin-bottom: 1.5rem;
+    }
+
+    /* Pozvané školy Section */
+    .pozvané-školy {
+        padding: 2rem 1rem; /* Reduce padding for mobile */
+    }
+
+    .pozvané-školy h2 {
+        font-size: 2rem; /* Smaller font size for mobile */
+        margin-bottom: 1rem;
+    }
+
+    .pozvané-školy .description {
+        font-size: 1rem; /* Smaller font size for mobile */
+        margin-bottom: 1.5rem;
+    }
+
+    /* PDF Container for Mobile */
+    .pdf-container {
+        display: none; /* Hide PDF viewer on mobile */
+    }
+
+    /* Download Button for Mobile */
+    .download-button {
+        display: block; /* Show download button on mobile */
+        margin-top: 1.5rem;
+    }
+
+    .download-button a {
+        padding: 0.75rem 1.5rem; /* Adjust padding for mobile */
+        font-size: 0.9rem; /* Smaller font size for mobile */
+    }
+    /* Coming Soon Section */
+    .coming-soon {
+        padding: 1.5rem; /* Adjust padding for mobile */
+    }
+
+    .coming-soon p {
+        font-size: 1rem; /* Smaller font size for mobile */
     }
 }

@@ -188,3 +188,95 @@
         opacity: 1;
     }
 }
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    /* Header Background */
+    .header-background {
+        min-height: 50vh; /* Reduce height for mobile */
+    }
+
+    /* Hero Section */
+    .hero h1 {
+        font-size: 2.5rem; /* Smaller font size for mobile */
+        margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem; /* Smaller font size for mobile */
+        margin-bottom: 1.5rem;
+    }
+
+    /* About Section */
+    .about {
+        padding: 2rem 1rem; /* Reduce padding for mobile */
+    }
+
+    /* Logo and Cards Section */
+    .logo-and-cards {
+        flex-direction: column; /* Stack logo and cards vertically */
+        gap: 2rem; /* Add spacing between logo and cards */
+    }
+
+
+    .about-logo-container {
+        display: flex;
+        justify-content: center; /* Center the logo horizontally */
+        align-items: center; /* Center the logo vertically */
+        width: 100%; /* Ensure the container takes full width */
+    }
+
+    .about-logo {
+        height: 200px; /* Smaller logo size for mobile */
+        width: auto; /* Maintain aspect ratio */
+        margin: 0 auto; /* Center the logo horizontally */
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr; /* Single column layout for mobile */
+        gap: 1rem; /* Reduce gap between cards */
+    }
+
+    .about-card {
+        padding: 1rem; /* Reduce padding for mobile */
+    }
+
+    .card-icon {
+        font-size: 1.5rem; /* Smaller icon size for mobile */
+    }
+
+    .about-card h3 {
+        font-size: 1.25rem; /* Smaller font size for mobile */
+    }
+
+    .about-card p {
+        font-size: 0.9rem; /* Smaller font size for mobile */
+    }
+
+    /* Team Section */
+    .team-section h2 {
+        font-size: 2rem; /* Smaller font size for mobile */
+        margin-bottom: 1.5rem;
+    }
+
+    .team-cards {
+        grid-template-columns: 1fr; /* Single column layout for mobile */
+        gap: 1rem; /* Reduce gap between team cards */
+    }
+
+    .team-card {
+        padding: 1rem; /* Reduce padding for mobile */
+    }
+
+    .team-icon {
+        font-size: 1.5rem; /* Smaller icon size for mobile */
+    }
+
+    .team-card h3 {
+        font-size: 1.25rem; /* Smaller font size for mobile */
+    }
+
+    .team-card p {
+        font-size: 0.9rem; /* Smaller font size for mobile */
+    }
+}
