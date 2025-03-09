@@ -69,7 +69,16 @@
     font-size: 2.5rem;
     margin-bottom: 2rem;
 }
-
+.dokumenty-content .description {
+    font-size: 1.1rem;
+    color: #b8b8b8;
+    margin-bottom: 2rem;
+}
+.dokumenty-content b:hover {
+    color: #ffffff;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
 /* PDF Container for Desktop */
 .pdf-container {
     display: block;
