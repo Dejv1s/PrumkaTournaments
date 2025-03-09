@@ -532,3 +532,114 @@
     background-color: #4b8aff; /* Active dot color */
 }
 
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+    /* Center the hero text and adjust layout */
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 0;
+    }
+
+    .hero-text {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .hero-cta {
+        display: none; /* Hide the CTA button on mobile */
+    }
+
+    .hero h1 {
+        font-size: 2.5rem; /* Adjust font size for mobile */
+    }
+
+    .hero p {
+        font-size: 1rem; /* Adjust font size for mobile */
+    }
+
+    .logo-container {
+        margin-bottom: 1rem;
+    }
+
+    .hero-logo {
+        width: 100px; /* Adjust logo size for mobile */
+    }
+
+    /* Adjust the new generation section for mobile */
+    .new-generation-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .new-generation-logo {
+        margin-right: 0;
+        margin-bottom: 2rem;
+    }
+
+    .generation-logo {
+        width: 200px; /* Adjust logo size for mobile */
+    }
+
+    .cards {
+        grid-template-columns: 1fr; /* Single column for cards on mobile */
+    }
+
+    /* Social Cards for Mobile */
+    .social-cards {
+        flex-direction: column; /* Stack cards vertically */
+        align-items: center; /* Center cards horizontally */
+        gap: 1rem; /* Add space between stacked cards */
+    }
+
+    .social-card {
+        width: 90%; /* Make cards take up most of the screen width */
+        max-width: 90%; /* Ensure cards don't overflow */
+        min-height: auto; /* Remove fixed height for mobile */
+        padding: 1.5rem; /* Adjust padding for mobile */
+        display: flex;
+        flex-direction: column;
+        justify-content: center; /* Center content vertically */
+        align-items: center; /* Center content horizontally */
+    }
+
+    .social-card h3 {
+        font-size: 1.25rem; /* Adjust heading size for mobile */
+        margin-bottom: 0.5rem; /* Reduce margin for tighter spacing */
+    }
+
+    .social-card p {
+        font-size: 0.9rem; /* Adjust paragraph size for mobile */
+        margin-bottom: 0; /* Remove margin to avoid empty space */
+    }
+
+    .social-icon {
+        font-size: 2.5rem; /* Adjust icon size for mobile */
+        margin-bottom: 0.75rem; /* Reduce margin for tighter spacing */
+    }
+
+    /* Adjust sponsor carousel for mobile */
+    .sponsor-group {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns on mobile as well */
+        gap: 0.5rem; /* Reduce gap for smaller screens */
+    }
+
+    .sponsor-card {
+        padding: 0.5rem; /* Reduce padding for smaller screens */
+    }
+
+    .sponsor-image {
+        width: 100px; /* Adjust image size for mobile */
+        height: 100px;
+    }
+
+    .sponsor-card h3 {
+        font-size: 1.25rem; /* Adjust font size for mobile */
+    }
+
+    .sponsor-card p {
+        font-size: 0.875rem; /* Adjust font size for mobile */
+    }
+}

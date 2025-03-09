@@ -134,3 +134,94 @@ body.nav-open {
     background: rgba(43, 67, 226, 0.2);
     color: #4b8aff;
 }
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    z-index: 1001;
+}
+
+.hamburger .bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 70%;
+        background: rgba(13, 14, 16, 0.51);
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        transition: right 0.3s ease;
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    /* Dropdown styling for mobile */
+    .dropdown {
+        position: relative;
+        text-align: center;
+    }
+
+    .dropdown > a::after {
+        content: '▼'; /* Add the dropdown icon */
+        font-size: 0.8em;
+        margin-left: 0.5em;
+        display: inline-block;
+        transition: transform 0.3s;
+    }
+
+    .dropdown.open > a::after {
+        transform: rotate(180deg);
+    }
+    .dropdown-content {
+        position: static;
+        transform: translateX(0);
+        background: transparent;
+        backdrop-filter: none;
+        border: none;
+        opacity: 1;
+        visibility: visible;
+        display: none; /* Hide dropdown content by default */
+        padding-left: 1rem; /* Indent dropdown links for better hierarchy */
+    }
+
+    .dropdown.open .dropdown-content {
+        display: block; /* Show dropdown content when open */
+    }
+
+    .dropdown-content a {
+        padding: 0.5rem 0;
+    }
+}
+
+/* Hamburger Animation */
+.hamburger.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
