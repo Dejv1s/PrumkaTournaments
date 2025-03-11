@@ -144,6 +144,42 @@
 .btn:hover {
     background-color: #3a6fcc;
 }
+/* Dokumenty & Pravidla Section */
+.administration {
+    padding: 5rem 2rem;
+    background-color: #08080C;
+    color: white;
+    text-align: center;
+}
+.administration h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.administration-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.administration-list {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.administration-list li {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    color: #b8b8b8;
+}
+
+.administration-list i {
+    margin-right: 0.5rem;
+    color: #4b8aff;
+}
 
 /* Registration Section */
 .registration {
