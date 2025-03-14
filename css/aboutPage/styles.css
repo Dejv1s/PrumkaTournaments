@@ -188,7 +188,31 @@
         opacity: 1;
     }
 }
+/* Add this to your existing CSS */
+.instagram-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #ffffff; /* Instagram icon color */
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
 
+.instagram-link:hover {
+    color: #c13584; /* Instagram brand color on hover */
+}
+
+/* Adjust the team card layout to accommodate the Instagram icon */
+.team-card {
+    position: relative;
+    padding-bottom: 3rem; /* Add some padding at the bottom for the Instagram icon */
+}
+
+.team-card .instagram-link {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
 /* Mobile Styles */
 @media (max-width: 768px) {
     /* Header Background */
@@ -265,9 +289,12 @@
     }
 
     .team-card {
-        padding: 1rem; /* Reduce padding for mobile */
+        padding-bottom: 2.5rem; /* Reduce padding for mobile */
     }
-
+    .instagram-link {
+        font-size: 1.25rem; /* Smaller icon size for mobile */
+        bottom: 0.5rem; /* Adjust position for mobile */
+    }
     .team-icon {
         font-size: 1.5rem; /* Smaller icon size for mobile */
     }
