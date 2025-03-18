@@ -156,11 +156,38 @@
 }
 
 .prize-pool {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
     font-size: 1rem;
     color: #b8b8b8;
     margin-bottom: 0.5rem;
 }
-
+.additional-prizes {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #4b8aff;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    z-index: 10;
+    margin-top: 0.5rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.additional-prizes li {
+    list-style: none;
+    margin-bottom: 0.25rem;
+}
+.prize-pool:hover .additional-prizes {
+    display: block;
+    opacity: 1;
+}
 .prize-pool b {
     color: #4b8aff;
 }
@@ -297,5 +324,28 @@
     /* Game Tags */
     .game-tag {
         font-size: 0.7rem; /* Smaller font size for mobile */
+    }
+
+    .prize-pool {
+        position: relative;
+        display: block; /* Změníme na blok, aby se lépe zobrazilo na mobilu */
+        text-align: center; /* Zarovnání textu na střed */
+    }
+
+    .additional-prizes {
+        position: static; /* Změníme na statické pozicování pro mobil */
+        transform: none; /* Zrušíme transformaci */
+        width: 100%; /* Plná šířka */
+        margin-top: 0.5rem; /* Odsazení od prize pool */
+        padding: 0.5rem; /* Menší padding pro mobil */
+        font-size: 0.8rem; /* Menší velikost písma pro mobil */
+        white-space: normal; /* Povolíme zalomení textu */
+        background-color: rgba(75, 138, 255, 0.9); /* Průhlednější pozadí */
+        border-radius: 4px; /* Menší zaoblení rohů */
+    }
+
+    .prize-pool:hover .additional-prizes {
+        display: block; /* Zobrazíme i na mobilu */
+        opacity: 1; /* Plná viditelnost */
     }
 }
