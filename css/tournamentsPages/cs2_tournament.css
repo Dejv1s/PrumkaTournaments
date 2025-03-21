@@ -180,6 +180,70 @@
     margin-right: 0.5rem;
     color: #4b8aff;
 }
+/* Rozpis Zápasů Section */
+.rozpis-zapasu {
+    padding: 5rem 2rem;
+    background-color: #08080C;
+    color: white;
+    text-align: center;
+}
+
+.rozpis-zapasu h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.rozpis-zapasu-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.rozpis-zapasu-list {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.rozpis-zapasu-list li {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    color: #b8b8b8;
+}
+
+.rozpis-zapasu-list i {
+    margin-right: 0.5rem;
+    color: #4b8aff;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    padding: 1rem 2rem;
+    background-color: #4b8aff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn:hover {
+    background-color: #3a6fcc;
+}
+
+.btn i {
+    font-size: 1.2rem;
+}
 
 /* Registration Section */
 .registration {
@@ -297,6 +361,23 @@
     .btn {
         width: 100%;
         text-align: center;
+    }
+
+    .rozpis-zapasu {
+        padding: 2rem 1rem;
+    }
+
+    .rozpis-zapasu h2 {
+        font-size: 2rem;
+    }
+
+    .rozpis-zapasu-list li {
+        font-size: 1rem;
+    }
+
+    .btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
     }
 
     .participating-teams {
