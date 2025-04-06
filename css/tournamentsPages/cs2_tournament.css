@@ -123,20 +123,13 @@
 }
 
 .info-card li {
+    justify-content: center;
     margin-bottom: 0.75rem;
     color: #b8b8b8;
     position: relative;
+    text-decoration: none;
     padding-left: 1.5rem;
     line-height: 1.6;
-}
-
-
-.info-card li::before {
-    content: "•";
-    color: #4b8aff;
-    position: absolute;
-    left: 0;
-    font-weight: bold;
 }
 
 /* Prize Pool Specific */
