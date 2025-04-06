@@ -108,8 +108,8 @@
     cursor: pointer;
 }
 .about-card:hover .card-icon {
-    color: #c9c9c9; /* Change icon color on hover */
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    color: #c9c9c9;
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 .card-icon {
@@ -166,8 +166,8 @@
     color: #ffffff;
 }
 .team-card:hover .team-icon {
-        color: #c9c9c9; /* Change icon color on hover */
-        transform: scale(1.1); /* Slightly larger icon on hover */
+        color: #c9c9c9;
+        transform: scale(1.1);
         transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 .team-card h3 {
@@ -192,19 +192,18 @@
 .instagram-link {
     display: inline-block;
     margin-top: 1rem;
-    color: #ffffff; /* Instagram icon color */
+    color: #ffffff;
     font-size: 1.5rem;
     transition: color 0.3s ease;
 }
 
 .instagram-link:hover {
-    color: #c13584; /* Instagram brand color on hover */
+    color: #c13584;
 }
 
-/* Adjust the team card layout to accommodate the Instagram icon */
 .team-card {
     position: relative;
-    padding-bottom: 3rem; /* Add some padding at the bottom for the Instagram icon */
+    padding-bottom: 3rem;
 }
 
 .team-card .instagram-link {
@@ -217,93 +216,93 @@
 @media (max-width: 768px) {
     /* Header Background */
     .header-background {
-        min-height: 50vh; /* Reduce height for mobile */
+        min-height: 50vh;
     }
 
     /* Hero Section */
     .hero h1 {
-        font-size: 2.5rem; /* Smaller font size for mobile */
+        font-size: 2.5rem;
         margin-bottom: 0.5rem;
     }
 
     .hero p {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
         margin-bottom: 1.5rem;
     }
 
     /* About Section */
     .about {
-        padding: 2rem 1rem; /* Reduce padding for mobile */
+        padding: 2rem 1rem;
     }
 
     /* Logo and Cards Section */
     .logo-and-cards {
-        flex-direction: column; /* Stack logo and cards vertically */
-        gap: 2rem; /* Add spacing between logo and cards */
+        flex-direction: column;
+        gap: 2rem;
     }
 
 
     .about-logo-container {
         display: flex;
-        justify-content: center; /* Center the logo horizontally */
-        align-items: center; /* Center the logo vertically */
-        width: 100%; /* Ensure the container takes full width */
+        justify-content: center;
+        align-items: center;
+        width: 100%;
     }
 
     .about-logo {
-        height: 200px; /* Smaller logo size for mobile */
-        width: auto; /* Maintain aspect ratio */
-        margin: 0 auto; /* Center the logo horizontally */
+        height: 200px;
+        width: auto;
+        margin: 0 auto;
     }
 
     .cards-container {
-        grid-template-columns: 1fr; /* Single column layout for mobile */
-        gap: 1rem; /* Reduce gap between cards */
+        grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
     .about-card {
-        padding: 1rem; /* Reduce padding for mobile */
+        padding: 1rem;
     }
 
     .card-icon {
-        font-size: 1.5rem; /* Smaller icon size for mobile */
+        font-size: 1.5rem;
     }
 
     .about-card h3 {
-        font-size: 1.25rem; /* Smaller font size for mobile */
+        font-size: 1.25rem;
     }
 
     .about-card p {
-        font-size: 0.9rem; /* Smaller font size for mobile */
+        font-size: 0.9rem;
     }
 
     /* Team Section */
     .team-section h2 {
-        font-size: 2rem; /* Smaller font size for mobile */
+        font-size: 2rem;
         margin-bottom: 1.5rem;
     }
 
     .team-cards {
-        grid-template-columns: 1fr; /* Single column layout for mobile */
-        gap: 1rem; /* Reduce gap between team cards */
+        grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
     .team-card {
-        padding-bottom: 2.5rem; /* Reduce padding for mobile */
+        padding-bottom: 2.5rem;
     }
     .instagram-link {
-        font-size: 1.25rem; /* Smaller icon size for mobile */
-        bottom: 0.5rem; /* Adjust position for mobile */
+        font-size: 1.25rem;
+        bottom: 0.5rem;
     }
     .team-icon {
-        font-size: 1.5rem; /* Smaller icon size for mobile */
+        font-size: 1.5rem;
     }
 
     .team-card h3 {
-        font-size: 1.25rem; /* Smaller font size for mobile */
+        font-size: 1.25rem;
     }
 
     .team-card p {
-        font-size: 0.9rem; /* Smaller font size for mobile */
+        font-size: 0.9rem;
     }
 }

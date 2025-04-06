@@ -43,6 +43,7 @@
     margin-bottom: 1rem;
     line-height: 1.2;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    color: #fff;
 }
 
 .hero p {
@@ -52,84 +53,116 @@
     color: #b8b8b8;
 }
 
-/* Základní Informace Section */
-.basic-info {
+/* Tournament Sections */
+.tournament-section {
     padding: 5rem 2rem;
     background-color: #08080C;
     color: white;
-    text-align: center;
 }
-.basic-info h2 {
-    font-size: 2.5rem;
-    margin-bottom: 2rem;
-    color: white;
-}
-.info-content {
+
+.tournament-content {
     max-width: 1400px;
     margin: 0 auto;
 }
 
-.info-list {
-    list-style-type: none;
-    padding: 0;
-    text-align: left;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.info-list li {
-    margin-bottom: 1rem;
-    font-size: 1.25rem;
-    color: #b8b8b8;
-}
-
-.info-list i {
-    margin-right: 0.5rem;
-    color: #4b8aff;
-}
-
-/* Dokumenty & Pravidla Section */
-.documents-rules {
-    padding: 5rem 2rem;
-    background-color: #08080C;
-    color: white;
-    text-align: center;
-}
-.documents-rules h2 {
+.tournament-section h2 {
     font-size: 2.5rem;
     margin-bottom: 2rem;
     color: white;
+    text-align: center;
+    position: relative;
 }
 
-.documents-rules-content {
-    max-width: 1400px;
-    margin: 0 auto;
+/* Info Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
 }
 
-.documents-list {
+.info-card {
+    background: rgba(31, 31, 31, 0.23);
+    backdrop-filter: blur(10px);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.21);
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.info-card i {
+    font-size: 2rem;
+    color: #4b8aff;
+    margin-bottom: 1rem;
+}
+
+.info-card:hover i {
+    color: #336fe0;
+    transform: scale(1.1);
+    transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+}
+
+.info-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+
+.info-card ul {
     list-style-type: none;
     padding: 0;
     text-align: left;
-    max-width: 800px;
-    margin: 0 auto;
 }
 
-.documents-list li {
-    margin-bottom: 1rem;
-    font-size: 1.25rem;
+.info-card li {
+    margin-bottom: 0.75rem;
     color: #b8b8b8;
+    position: relative;
+    padding-left: 1.5rem;
+    line-height: 1.6;
 }
 
-.documents-list i {
-    margin-right: 0.5rem;
+
+.info-card li::before {
+    content: "•";
     color: #4b8aff;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
 }
 
+/* Prize Pool Specific */
+.prize-card {
+    background: linear-gradient(135deg, rgba(75,138,255,0.1) 0%, rgba(31,31,31,0.3) 100%);
+}
+
+.prize-card i {
+    color: #ffd700;
+}
+
+.prize-card:nth-child(2) i {
+    color: #c0c0c0;
+}
+
+.prize-card:nth-child(3) i {
+    color: #cd7f32;
+}
+
+/* Buttons */
 .buttons {
     display: flex;
     justify-content: center;
     gap: 2rem;
     margin-top: 2rem;
+    flex-wrap: wrap;
 }
 
 .btn {
@@ -138,134 +171,77 @@
     color: white;
     text-decoration: none;
     border-radius: 8px;
-    transition: background-color 0.3s ease;
-}
-
-.btn:hover {
-    background-color: #3a6fcc;
-}
-/* Dokumenty & Pravidla Section */
-.administration {
-    padding: 5rem 2rem;
-    background-color: #08080C;
-    color: white;
-    text-align: center;
-}
-.administration h2 {
-    font-size: 2.5rem;
-    margin-bottom: 2rem;
-    color: white;
-}
-
-.administration-content {
-    max-width: 1400px;
-    margin: 0 auto;
-}
-
-.administration-list {
-    list-style-type: none;
-    padding: 0;
-    text-align: left;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.administration-list li {
-    margin-bottom: 1rem;
-    font-size: 1.25rem;
-    color: #b8b8b8;
-}
-
-.administration-list i {
-    margin-right: 0.5rem;
-    color: #4b8aff;
-}
-/* Rozpis Zápasů Section */
-.rozpis-zapasu {
-    padding: 5rem 2rem;
-    background-color: #08080C;
-    color: white;
-    text-align: center;
-}
-
-.rozpis-zapasu h2 {
-    font-size: 2.5rem;
-    margin-bottom: 2rem;
-    color: white;
-}
-
-.rozpis-zapasu-content {
-    max-width: 1400px;
-    margin: 0 auto;
-}
-
-.rozpis-zapasu-list {
-    list-style-type: none;
-    padding: 0;
-    text-align: left;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.rozpis-zapasu-list li {
-    margin-bottom: 1rem;
-    font-size: 1.25rem;
-    color: #b8b8b8;
-}
-
-.rozpis-zapasu-list i {
-    margin-right: 0.5rem;
-    color: #4b8aff;
-}
-
-.buttons {
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-    margin-top: 2rem;
-}
-
-.btn {
-    padding: 1rem 2rem;
-    background-color: #4b8aff;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-    transition: background-color 0.3s ease;
+    transition: all 0.3s ease;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
 }
 
 .btn:hover {
     background-color: #3a6fcc;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
 .btn i {
     font-size: 1.2rem;
 }
 
-/* Registration Section */
-.registration {
-    padding: 5rem 2rem;
-    background-color: #08080C;
-    color: white;
-    text-align: center;
+/* Teams Table */
+.teams-table-container {
+    overflow-x: auto;
+    margin: 2rem 0;
+    border-radius: 12px;
+    background: rgba(31, 31, 31, 0.23);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.21);
 }
-.registration h2 {
-    font-size: 2.5rem;
-    margin-bottom: 2rem;
-    color: white;
-}
-.registration-content {
-    max-width: 1400px;
+
+.teams-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #b8b8b8;
     margin: 0 auto;
 }
 
+.teams-table th, .teams-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(75, 138, 255, 0.3);
+}
+
+.teams-table th {
+    color: #4b8aff;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.teams-table tr:hover {
+    background-color: rgba(75, 138, 255, 0.1);
+}
+
+/* Registration */
 .registration-closed {
     font-size: 1.5rem;
     color: #ff4b4b;
     margin-bottom: 1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.registration-text {
+    text-align: center;
+    color: #b8b8b8;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+.discord-container {
+    text-align: center;
+    margin-top: 2rem;
 }
 
 .discord-link {
@@ -273,63 +249,31 @@
     padding: 1rem 2rem;
     background-color: #7289da;
     color: white;
-    margin-top: 2rem;
     text-decoration: none;
     border-radius: 8px;
-    transition: background-color 0.3s ease;
-    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    font-weight: 600;
 }
 
 .discord-link:hover {
     background-color: #5a6fbb;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
 .discord-link i {
     margin-right: 0.5rem;
 }
 
-/* Participating Teams Section */
-.participating-teams {
-    padding: 5rem 2rem;
-    background-color: #08080C;
-    color: white;
-    text-align: center;
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
 }
-
-.participating-teams h2 {
-    font-size: 2.5rem;
-    margin-bottom: 2rem;
-    color: white;
-}
-
-.teams-content {
-    max-width: 1400px;
-    margin: 0 auto;
-}
-
-.teams-table {
-    width: 100%;
-    max-width: 800px;
-    margin: 0 auto;
-    border-collapse: collapse;
-    color: #b8b8b8;
-}
-
-.teams-table th, .teams-table td {
-    padding: 1rem;
-    text-align: left;
-    border-bottom: 1px solid #4b8aff;
-}
-
-.teams-table th {
-    color: #4b8aff;
-    font-size: 1.25rem;
-}
-
-.teams-table td {
-    font-size: 1rem;
-}
-
 
 /* Mobile Styles */
 @media (max-width: 768px) {
@@ -345,12 +289,16 @@
         font-size: 1rem;
     }
 
-    .basic-info, .documents-rules, .registration {
-        padding: 2rem 1rem;
+    .tournament-section {
+        padding: 3rem 1rem;
     }
 
-    .info-list li, .documents-list li, .administration-list li {
-        font-size: 1rem;
+    .tournament-section h2 {
+        font-size: 2rem;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
     }
 
     .buttons {
@@ -361,36 +309,11 @@
     .btn {
         width: 100%;
         text-align: center;
-    }
-
-    .rozpis-zapasu {
-        padding: 2rem 1rem;
-    }
-
-    .rozpis-zapasu h2 {
-        font-size: 2rem;
-    }
-
-    .rozpis-zapasu-list li {
-        font-size: 1rem;
-    }
-
-    .btn {
-        padding: 0.75rem 1.5rem;
-        font-size: 1rem;
-    }
-
-    .participating-teams {
-        padding: 2rem 1rem;
+        justify-content: center;
     }
 
     .teams-table th, .teams-table td {
         padding: 0.75rem;
-        font-size: 0.875rem;
+        font-size: 0.9rem;
     }
-
-    .registration-closed {
-        font-size: 1.25rem;
-    }
-
 }

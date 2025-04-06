@@ -97,11 +97,11 @@
     padding: 2rem;
     border-radius: 12px;
     animation: fadeIn 2.5s ease-in-out;
-    display: flex; /* Enable Flexbox */
-    flex-direction: column; /* Stack items vertically */
-    align-items: center; /* Center items horizontally */
-    justify-content: center; /* Center items vertically */
-    text-align: center; /* Center text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
 
 /* Discord Logo */
@@ -121,7 +121,7 @@
 
 /* CTA Button Styling */
 .cta-button {
-    background-color: #5865f2; /* Discord's brand color */
+    background-color: #5865f2;
     color: white;
     padding: 0.75rem 1.5rem;
     border-radius: 8px;
@@ -133,12 +133,12 @@
 }
 
 .cta-button:hover {
-    background-color: #4752c4; /* Slightly darker Discord color on hover */
-    transform: translateY(-2px); /* Slight lift effect */
+    background-color: #4752c4;
+    transform: translateY(-2px);
 }
 
 .cta-button:active {
-    transform: translateY(0); /* Reset lift effect on click */
+    transform: translateY(0);
 }
 
 .scroll-text {
@@ -180,8 +180,8 @@
     z-index: 2;
     animation: fadeIn 2s ease;
     opacity: 1;
-    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1); /* Smoother transition */
-    pointer-events: none; /* Prevents the indicator from interfering with clicks */
+    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
 }
 
 .mouse {
@@ -195,8 +195,8 @@
 .mouse::before {
     content: "";
     position: absolute;
-    top: 6px; /* Changed from left positioning to top */
-    left: 50%; /* Center horizontally */
+    top: 6px;
+    left: 50%;
     transform: translateX(-50%);
     width: 6px;
     height: 6px;
@@ -242,12 +242,12 @@
 
 .new-generation-logo {
     flex: 0 0 auto;
-    width: 300px; /* Fixed width for the logo container */
-    height: 100%; /* Match the height of the cards */
+    width: 300px;
+    height: 100%;
     display: flex;
     margin-right: 10rem;
-    align-items: center; /* Center the logo vertically */
-    justify-content: center; /* Center the logo horizontally */
+    align-items: center;
+    justify-content: center;
 }
 
 .generation-logo {
@@ -271,19 +271,19 @@
 /* Cards */
 .cards {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
 }
 
 
 .card {
-    background: rgba(31, 31, 31, 0.23); /* Transparent white background */
-    backdrop-filter: blur(10px); /* Blur effect */
+    background: rgba(31, 31, 31, 0.23);
+    backdrop-filter: blur(10px);
     padding: 1.5rem;
     border-radius: 12px;
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid rgba(255, 255, 255, 0.21); /* Subtle border */
+    border: 1px solid rgba(255, 255, 255, 0.21);
 }
 
 .card:hover {
@@ -293,14 +293,14 @@
 }
 
 .card-icon {
-    font-size: 2rem; /* Icon size */
-    color: #4b8aff; /* Icon color */
+    font-size: 2rem;
+    color: #4b8aff;
     margin-bottom: 1rem;
 }
 
 .card:hover .card-icon {
-    color: #4b8aff;
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    color: #336fe0;
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 
@@ -327,25 +327,25 @@
 /* Container for the scrolling background */
 .socials::before {
     content: "";
-    position: fixed; /* Fixed position to make it scroll with the page */
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url("/images/backgrounds/HomePage/headerBackground.jpg"); /* Same as header */
+    background-image: url("/images/backgrounds/HomePage/headerBackground.jpg");
     background-size: cover;
     background-position: center;
-    filter: brightness(0.5) blur(5px); /* Blur and darken */
-    z-index: -1; /* Place behind the content */
-    transform: scale(1.1); /* Scale the background to avoid white borders */
-    transform-origin: center; /* Ensure scaling is centered */
+    filter: brightness(0.5) blur(5px);
+    z-index: -1;
+    transform: scale(1.1);
+    transform-origin: center;
 }
 
 .socials-content {
     max-width: 1200px;
     margin: 0 auto;
-    position: relative; /* Ensure content is above the background */
-    z-index: 1; /* Place above the background */
+    position: relative;
+    z-index: 1;
 }
 
 .socials h2 {
@@ -359,22 +359,22 @@
     display: flex;
     justify-content: center;
     gap: 2rem;
-    flex-wrap: wrap; /* Wrap cards on smaller screens */
+    flex-wrap: wrap;
 }
 
 
 .social-card {
-    background: rgba(31, 31, 31, 0.23); /* Transparent background */
-    backdrop-filter: blur(10px); /* Blur effect */
+    background: rgba(31, 31, 31, 0.23);
+    backdrop-filter: blur(10px);
     padding: 2rem;
     border-radius: 12px;
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid rgba(255, 255, 255, 0.21); /* Subtle border */
-    text-decoration: none; /* Remove underline from links */
-    color: white; /* Text color */
-    flex: 1 1 300px; /* Flexible card sizing */
-    max-width: 300px; /* Limit card width */
+    border: 1px solid rgba(255, 255, 255, 0.21);
+    text-decoration: none;
+    color: white;
+    flex: 1 1 300px;
+    max-width: 300px;
 }
 
 .social-card:hover {
@@ -384,40 +384,40 @@
 
 /* Font Awesome Icons */
 .social-icon {
-    font-size: 3rem; /* Icon size */
+    font-size: 3rem;
     margin-bottom: 1rem;
 }
 
 /* Discord Icon Color */
 .social-card .fa-discord {
-    color: #5865f2; /* Discord's brand color */
+    color: #5865f2;
 }
 
 /* Instagram Icon Color */
 .social-card .fa-instagram {
-    color: #e1306c; /* Instagram's brand color */
+    color: #e1306c;
 }
 
 /* Twitch Icon Color */
 .social-card .fa-twitch {
-    color: #9146ff; /* Twitch's brand color */
+    color: #9146ff;
 }
 
 .social-card:hover .fa-discord {
     color: #6470f3;
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 
 .social-card:hover .fa-instagram {
     color: #e1306c;
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 
 .social-card:hover .fa-twitch {
     color: #9146ff;
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 
@@ -465,21 +465,21 @@
 
 .sponsor-cards {
     display: flex;
-    transition: transform 0.5s ease; /* Smooth sliding animation */
+    transition: transform 0.5s ease;
 }
 
 .sponsor-group {
-    flex: 0 0 100%; /* Each group takes full width */
+    flex: 0 0 100%;
     display: flex;
     justify-content: space-around;
     padding: 1rem;
     box-sizing: border-box;
-    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    flex-wrap: wrap;
 }
 
 
 .sponsor-card {
-    flex: 0 0 30%; /* Each card takes 30% of the group width */
+    flex: 0 0 30%;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -490,9 +490,9 @@
 
 /* Standardized Image Size */
 .sponsor-image {
-    width: 150px; /* Fixed width */
-    height: 150px; /* Fixed height */
-    object-fit: contain; /* Ensure the image fits within the container */
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
     margin-bottom: 1rem;
     border-radius: 12px;
 }
@@ -529,12 +529,11 @@
 }
 
 .dot.active {
-    background-color: #4b8aff; /* Active dot color */
+    background-color: #4b8aff;
 }
 
 /* Mobile Responsive Styles */
 @media (max-width: 768px) {
-    /* Center the hero text and adjust layout */
     .hero-content {
         flex-direction: column;
         text-align: center;
@@ -548,15 +547,15 @@
     }
 
     .hero-cta {
-        display: none; /* Hide the CTA button on mobile */
+        display: none;
     }
 
     .hero h1 {
-        font-size: 2.5rem; /* Adjust font size for mobile */
+        font-size: 2.5rem;
     }
 
     .hero p {
-        font-size: 1rem; /* Adjust font size for mobile */
+        font-size: 1rem;
     }
 
     .logo-container {
@@ -564,10 +563,10 @@
     }
 
     .hero-logo {
-        width: 100px; /* Adjust logo size for mobile */
+        width: 100px;
     }
 
-    /* Adjust the new generation section for mobile */
+
     .new-generation-content {
         flex-direction: column;
         align-items: center;
@@ -580,66 +579,66 @@
     }
 
     .generation-logo {
-        width: 200px; /* Adjust logo size for mobile */
+        width: 200px;
     }
 
     .cards {
-        grid-template-columns: 1fr; /* Single column for cards on mobile */
+        grid-template-columns: 1fr;
     }
 
     /* Social Cards for Mobile */
     .social-cards {
-        flex-direction: column; /* Stack cards vertically */
-        align-items: center; /* Center cards horizontally */
-        gap: 1rem; /* Add space between stacked cards */
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
     }
 
     .social-card {
-        width: 90%; /* Make cards take up most of the screen width */
-        max-width: 90%; /* Ensure cards don't overflow */
-        min-height: auto; /* Remove fixed height for mobile */
-        padding: 1.5rem; /* Adjust padding for mobile */
+        width: 90%;
+        max-width: 90%;
+        min-height: auto;
+        padding: 1.5rem;
         display: flex;
         flex-direction: column;
-        justify-content: center; /* Center content vertically */
-        align-items: center; /* Center content horizontally */
+        justify-content: center;
+        align-items: center;
     }
 
     .social-card h3 {
-        font-size: 1.25rem; /* Adjust heading size for mobile */
-        margin-bottom: 0.5rem; /* Reduce margin for tighter spacing */
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
     }
 
     .social-card p {
-        font-size: 0.9rem; /* Adjust paragraph size for mobile */
-        margin-bottom: 0; /* Remove margin to avoid empty space */
+        font-size: 0.9rem;
+        margin-bottom: 0;
     }
 
     .social-icon {
-        font-size: 2.5rem; /* Adjust icon size for mobile */
-        margin-bottom: 0.75rem; /* Reduce margin for tighter spacing */
+        font-size: 2.5rem;
+        margin-bottom: 0.75rem;
     }
 
     /* Adjust sponsor carousel for mobile */
     .sponsor-group {
-        grid-template-columns: repeat(3, 1fr); /* 3 columns on mobile as well */
-        gap: 0.5rem; /* Reduce gap for smaller screens */
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.5rem;
     }
 
     .sponsor-card {
-        padding: 0.5rem; /* Reduce padding for smaller screens */
+        padding: 0.5rem;
     }
 
     .sponsor-image {
-        width: 100px; /* Adjust image size for mobile */
+        width: 100px;
         height: 100px;
     }
 
     .sponsor-card h3 {
-        font-size: 1.25rem; /* Adjust font size for mobile */
+        font-size: 1.25rem;
     }
 
     .sponsor-card p {
-        font-size: 0.875rem; /* Adjust font size for mobile */
+        font-size: 0.875rem;
     }
 }
