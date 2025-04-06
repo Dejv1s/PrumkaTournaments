@@ -150,49 +150,49 @@
 @media (max-width: 768px) {
     /* Header Background */
     .header-background {
-        min-height: 50vh; /* Reduce height for mobile */
+        min-height: 50vh;
     }
 
     /* Hero Section */
     .hero h1 {
-        font-size: 2.5rem; /* Smaller font size for mobile */
+        font-size: 2.5rem;
         margin-bottom: 0.5rem;
     }
 
     .hero p {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
         margin-bottom: 1.5rem;
     }
 
     /* FAQ Section */
     .faq {
-        padding: 2rem 1rem; /* Reduce padding for mobile */
+        padding: 2rem 1rem;
     }
 
     .faq-intro h2 {
-        font-size: 2rem; /* Smaller font size for mobile */
+        font-size: 2rem;
         margin-bottom: 1rem;
     }
 
     .faq-intro p {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
     }
 
     /* FAQ Cards */
     .faq-card {
-        padding: 0.75rem; /* Reduce padding for mobile */
+        padding: 0.75rem;
     }
 
     .faq-question h3 {
-        font-size: 1.1rem; /* Smaller font size for mobile */
+        font-size: 1.1rem;
     }
 
     .faq-question i {
-        font-size: 1.1rem; /* Smaller icon size for mobile */
+        font-size: 1.1rem;
     }
 
     .faq-answer p {
-        font-size: 0.9rem; /* Smaller font size for mobile */
+        font-size: 0.9rem;
     }
 
 }

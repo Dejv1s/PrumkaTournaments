@@ -52,8 +52,6 @@
     color: #b8b8b8;
 }
 
-/* Contact Cards Section */
-
 /* Section Header */
 .section-header {
     width: 100%;
@@ -110,7 +108,7 @@
 .card-icon {
     font-size: 2rem;
     margin-bottom: 1rem;
-    color: #4b8aff; /* Icon color */
+    color: #4b8aff;
 }
 
 .contact-card:hover .card-icon {
@@ -140,24 +138,24 @@
 }
 /* Discord Card */
 .discord-card {
-    background: rgba(88, 101, 242, 0.1); /* Discord blue with transparency */
-    border: 1px solid rgba(88, 101, 242, 0.3); /* Discord blue border */
+    background: rgba(88, 101, 242, 0.1);
+    border: 1px solid rgba(88, 101, 242, 0.3);
 }
 
 .discord-card .card-icon {
-    color: #5865F2; /* Discord blue for icon */
+    color: #5865F2;
 }
 .discord-card:hover .card-icon {
-    color: #6470f3; /* Slightly darker blue on hover */
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    color: #6470f3;
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 .discord-card h3 {
-    color: #5865F2; /* Discord blue for title */
+    color: #5865F2;
 }
 
 .discord-card a {
-    color: #5865F2; /* Discord blue for link */
+    color: #5865F2;
     text-decoration: none;
     transition: opacity 0.3s ease;
 }
@@ -181,77 +179,77 @@
 @media (max-width: 768px) {
     /* Header Background */
     .header-background {
-        min-height: 50vh; /* Reduce height for mobile */
+        min-height: 50vh;
     }
 
     /* Hero Section */
     .hero h1 {
-        font-size: 2.5rem; /* Smaller font size for mobile */
+        font-size: 2.5rem;
         margin-bottom: 0.5rem;
     }
 
     .hero p {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
         margin-bottom: 1.5rem;
     }
 
     /* Contact Cards Section */
     .contact-cards {
-        padding: 2rem 1rem; /* Reduce padding for mobile */
+        padding: 2rem 1rem;
     }
 
     .section-header h2 {
-        font-size: 2rem; /* Smaller font size for mobile */
+        font-size: 2rem;
         margin-bottom: 1rem;
     }
 
     .section-header p {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
     }
 
     .contact-cards-content {
-        gap: 1rem; /* Reduce gap between cards */
+        gap: 1rem;
     }
 
     .contact-card {
-        padding: 1.5rem; /* Reduce padding for mobile */
-        width: 100%; /* Full width for mobile */
+        padding: 1.5rem;
+        width: 100%;
     }
 
     .card-icon {
-        font-size: 1.5rem; /* Smaller icon size for mobile */
+        font-size: 1.5rem;
     }
 
     .contact-card h3 {
-        font-size: 1.25rem; /* Smaller font size for mobile */
+        font-size: 1.25rem;
     }
 
     .contact-card p {
-        font-size: 0.9rem; /* Smaller font size for mobile */
+        font-size: 0.9rem;
     }
 
     /* Discord Card */
     .discord-card {
-        background: rgba(88, 101, 242, 0.1); /* Discord blue with transparency */
-        border: 1px solid rgba(88, 101, 242, 0.3); /* Discord blue border */
+        background: rgba(88, 101, 242, 0.1);
+        border: 1px solid rgba(88, 101, 242, 0.3);
     }
 
     .discord-card .card-icon {
-        color: #5865F2; /* Discord blue for icon */
+        color: #5865F2;
     }
 
     .discord-card:hover .card-icon {
-        color: #6470f3; /* Slightly darker blue on hover */
-        transform: scale(1.1); /* Slightly larger icon on hover */
+        color: #6470f3;
+        transform: scale(1.1);
         transition: transform 0.3s ease 0s, color 0.3s ease 0s;
     }
 
     .discord-card h3 {
-        color: #5865F2; /* Discord blue for title */
+        color: #5865F2;
     }
 
     .discord-card a {
-        color: #5865F2; /* Discord blue for link */
+        color: #5865F2;
         text-decoration: none;
         transition: opacity 0.3s ease;
     }

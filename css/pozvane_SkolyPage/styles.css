@@ -132,48 +132,48 @@
 @media (max-width: 768px) {
     /* Header Background */
     .header-background {
-        min-height: 50vh; /* Reduce height for mobile */
+        min-height: 50vh;
     }
 
     /* Hero Section */
     .hero h1 {
-        font-size: 2.5rem; /* Smaller font size for mobile */
+        font-size: 2.5rem;
         margin-bottom: 0.5rem;
     }
 
     .hero p {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
         margin-bottom: 1.5rem;
     }
 
     /* Pozvané školy Section */
     .pozvané-školy {
-        padding: 2rem 1rem; /* Reduce padding for mobile */
+        padding: 2rem 1rem;
     }
 
     .pozvané-školy h2 {
-        font-size: 2rem; /* Smaller font size for mobile */
+        font-size: 2rem;
         margin-bottom: 1rem;
     }
 
     .pozvané-školy .description {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
         margin-bottom: 1.5rem;
     }
 
     /* PDF Container for Mobile */
     .pdf-container {
-        display: none; /* Hide PDF viewer on mobile */
+        display: none;
     }
 
     /* Download Button for Mobile */
     .download-button {
-        display: block; /* Show download button on mobile */
+        display: block;
         margin-top: 1.5rem;
     }
 
     .download-button a {
-        padding: 0.75rem 1.5rem; /* Adjust padding for mobile */
-        font-size: 0.9rem; /* Smaller font size for mobile */
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
     }
 }

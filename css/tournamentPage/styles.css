@@ -107,15 +107,15 @@
 }
 
 .status-tag.upcoming {
-    background-color: #4b8aff; /* Upcoming color */
+    background-color: #4b8aff;
 }
 
 .status-tag.ongoing {
-    background-color: #28a745; /* Ongoing color */
+    background-color: #28a745;
 }
 
 .status-tag.completed {
-    background-color: #dc3545; /* Completed color */
+    background-color: #dc3545;
 }
 
 .card-icon {
@@ -143,11 +143,11 @@
 }
 
 .game-tag.pc {
-    background-color: #6c757d; /* PC tag color */
+    background-color: #6c757d;
 }
 
 .game-tag.team {
-    background-color: #17a2b8; /* Team tag color */
+    background-color: #17a2b8;
 }
 
 .card h3 {
@@ -193,8 +193,8 @@
 }
 .prize-pool-date {
     display: flex;
-    flex-direction: column; /* Stack items vertically */
-    gap: 0.1rem; /* Space between prize pool and date */
+    flex-direction: column;
+    gap: 0.1rem;
     margin-bottom: 1rem;
 }
 
@@ -264,88 +264,88 @@
 @media (max-width: 768px) {
     /* Header Background */
     .header-background {
-        min-height: 50vh; /* Reduce height for mobile */
+        min-height: 50vh;
     }
 
     /* Hero Section */
     .hero h1 {
-        font-size: 2.5rem; /* Smaller font size for mobile */
+        font-size: 2.5rem;
         margin-bottom: 0.5rem;
     }
 
     .hero p {
-        font-size: 1rem; /* Smaller font size for mobile */
+        font-size: 1rem;
         margin-bottom: 1.5rem;
     }
 
     /* Tournament Cards Section */
     .tournaments {
-        padding: 2rem 1rem; /* Reduce padding for mobile */
+        padding: 2rem 1rem;
     }
 
     .tournaments h2 {
-        font-size: 2rem; /* Smaller font size for mobile */
+        font-size: 2rem;
         margin-bottom: 1.5rem;
     }
 
     .cards {
-        grid-template-columns: 1fr; /* Single column layout for mobile */
-        gap: 1rem; /* Reduce gap between cards */
+        grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
     .card {
-        padding: 1rem; /* Reduce padding for mobile */
+        padding: 1rem;
     }
 
     .card h3 {
-        font-size: 1.25rem; /* Smaller font size for mobile */
+        font-size: 1.25rem;
     }
 
     .prize-pool, .date {
-        font-size: 0.9rem; /* Smaller font size for mobile */
+        font-size: 0.9rem;
     }
 
     .cta-button {
-        font-size: 0.8rem; /* Smaller font size for mobile */
-        padding: 0.5rem 0.75rem; /* Adjust padding for mobile */
+        font-size: 0.8rem;
+        padding: 0.5rem 0.75rem;
     }
 
     /* Game Icon */
     .game-icon {
-        width: 50px; /* Smaller icon size for mobile */
+        width: 50px;
         height: 50px;
     }
 
     /* Status Tags */
     .status-tag {
-        font-size: 0.7rem; /* Smaller font size for mobile */
+        font-size: 0.7rem;
     }
 
     /* Game Tags */
     .game-tag {
-        font-size: 0.7rem; /* Smaller font size for mobile */
+        font-size: 0.7rem;
     }
 
     .prize-pool {
         position: relative;
-        display: block; /* Změníme na blok, aby se lépe zobrazilo na mobilu */
-        text-align: center; /* Zarovnání textu na střed */
+        display: block;
+        text-align: center;
     }
 
     .additional-prizes {
-        position: static; /* Změníme na statické pozicování pro mobil */
-        transform: none; /* Zrušíme transformaci */
-        width: 100%; /* Plná šířka */
-        margin-top: 0.5rem; /* Odsazení od prize pool */
-        padding: 0.5rem; /* Menší padding pro mobil */
-        font-size: 0.8rem; /* Menší velikost písma pro mobil */
-        white-space: normal; /* Povolíme zalomení textu */
-        background-color: rgba(75, 138, 255, 0.9); /* Průhlednější pozadí */
-        border-radius: 4px; /* Menší zaoblení rohů */
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: 0.5rem;
+        padding: 0.5rem;
+        font-size: 0.8rem;
+        white-space: normal;
+        background-color: rgba(75, 138, 255, 0.9);
+        border-radius: 4px;
     }
 
     .prize-pool:hover .additional-prizes {
-        display: block; /* Zobrazíme i na mobilu */
-        opacity: 1; /* Plná viditelnost */
+        display: block;
+        opacity: 1;
     }
 }

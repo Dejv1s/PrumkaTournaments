@@ -1,18 +1,18 @@
 /* Footer Styles */
 footer {
-    position: relative; /* Changed from absolute to relative */
+    position: relative;
     bottom: 0;
     left: 0;
     width: 100%;
     background-color: #0D0D12;
     color: white;
-    padding: 4rem 6rem; /* Larger padding for a bigger footer */
+    padding: 4rem 6rem;
     box-sizing: border-box;
     z-index: 1000;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-top: 1px solid rgba(119, 118, 118, 0.51); /* Add a thin line above the footer */
+    border-top: 1px solid rgba(119, 118, 118, 0.51);
     font-weight: 700;
 }
 
@@ -20,59 +20,58 @@ footer {
 .footer-left {
     display: flex;
     align-items: center;
-    gap: 15px; /* Space between logo and text */
+    gap: 15px;
 }
 
 /* Průmka Tournaments Logo */
 .footer-logo {
-    height: 150px; /* Adjust size as needed */
+    height: 150px;
     width: auto;
     transition: transform 0.3s ease;
 }
 .footer-logo:hover {
-    transform: rotate(360deg); /* Rotate on hover */
-    cursor: pointer; /* Show pointer cursor on hover */
+    transform: rotate(360deg);
+    cursor: pointer;
 }
 
 /* Container for PRŮMKA TOURNAMENTS and Hosted section */
 .footer-text-container {
     display: flex;
-    flex-direction: column; /* Stack text vertically */
-    gap: 5px; /* Space between PRŮMKA TOURNAMENTS and Hosted section */
+    flex-direction: column;
+    gap: 5px;
 }
 
 /* Hosted by section */
 .hosted-by {
     display: flex;
-    align-items: center; /* Align Remardev logo and text horizontally */
-    gap: 5px; /* Space between logo and text */
+    align-items: center;
+    gap: 5px;
 }
 
 /* Remardev logo */
 .remardev-logo {
-    height: 20px; /* Adjust size as needed */
+    height: 20px;
     width: auto;
 }
 
-/* Style for the "Hosted on Remardev.com" link */
 .footer-link {
-    color: white; /* Link color */
-    text-decoration: none; /* Remove underline */
-    font-size: 14px; /* Smaller font size */
-    transition: opacity 0.3s ease; /* Smooth hover effect */
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: opacity 0.3s ease;
 }
 
 .footer-link:hover {
-    opacity: 0.8; /* Slightly fade on hover */
+    opacity: 0.8;
 }
 
 
 .footer-logo {
-    height: 50px; /* Larger logo */
+    height: 50px;
     width: auto;
 }
 .footer-text {
-    font-size: 20px; /* Larger text */
+    font-size: 20px;
     font-weight: bold;
 }
 
@@ -80,18 +79,18 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
-    gap: 10px; /* Space between text and icons */
+    gap: 10px;
 }
 
 .footer-icons {
     display: flex;
-    gap: 20px; /* Space between icons */
+    gap: 20px;
 }
 
 .footer-icons a {
     color: white;
     text-decoration: none;
-    font-size: 24px; /* Larger icons */
+    font-size: 24px;
     transition: color 0.3s ease;
 }
 
@@ -100,67 +99,67 @@ footer {
 }
 
 /* Icon Colors */
-.footer-icons .instagram { color: #E1306C; } /* Instagram pink */
-.footer-icons .discord { color: #5865F2; } /* Discord blue */
-.footer-icons .twitch { color: #9146FF; } /* Twitch purple */
+.footer-icons .instagram { color: #E1306C; }
+.footer-icons .discord { color: #5865F2; }
+.footer-icons .twitch { color: #9146FF; }
 
 .footer-icons .instagram:hover {
     color: #e1306c;
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 .footer-icons .discord:hover {
     color: #6470f3;
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 .footer-icons .twitch:hover {
     color: #9146ff;
-    transform: scale(1.1); /* Slightly larger icon on hover */
+    transform: scale(1.1);
     transition: transform 0.3s ease 0s, color 0.3s ease 0s;
 }
 
 /* Responsive Footer Styles */
 @media (max-width: 768px) {
     footer {
-        flex-direction: column; /* Stack footer content vertically */
-        align-items: center; /* Center-align content */
-        text-align: center; /* Center text */
-        padding: 2rem 1rem; /* Reduce padding for mobile */
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 2rem 1rem;
     }
 
     .footer-left {
-        flex-direction: column; /* Stack logo and text vertically */
-        align-items: center; /* Center-align content */
-        gap: 10px; /* Reduce gap between logo and text */
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
     }
 
     .footer-logo {
-        height: 100px; /* Smaller logo for mobile */
+        height: 100px;
     }
 
     .footer-text-container {
-        align-items: center; /* Center-align text */
+        align-items: center;
     }
 
     .hosted-by {
-        justify-content: center; /* Center-align hosted by section */
+        justify-content: center;
     }
 
     .footer-right {
-        align-items: center; /* Center-align icons */
-        margin-top: 1.5rem; /* Add space between left and right sections */
+        align-items: center;
+        margin-top: 1.5rem;
     }
 
     .footer-icons {
-        justify-content: center; /* Center-align icons */
+        justify-content: center;
     }
 
     .footer-icons a {
-        font-size: 20px; /* Slightly smaller icons for mobile */
+        font-size: 20px;
     }
 
     .footer-text {
-        font-size: 18px; /* Slightly smaller text for mobile */
+        font-size: 18px;
     }
 }

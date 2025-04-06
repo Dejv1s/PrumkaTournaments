@@ -182,7 +182,7 @@ body.nav-open {
     }
 
     .dropdown > a::after {
-        content: '▼'; /* Add the dropdown icon */
+        content: '▼';
         font-size: 0.8em;
         margin-left: 0.5em;
         display: inline-block;
@@ -200,12 +200,12 @@ body.nav-open {
         border: none;
         opacity: 1;
         visibility: visible;
-        display: none; /* Hide dropdown content by default */
-        padding-left: 1rem; /* Indent dropdown links for better hierarchy */
+        display: none;
+        padding-left: 1rem;
     }
 
     .dropdown.open .dropdown-content {
-        display: block; /* Show dropdown content when open */
+        display: block;
     }
 
     .dropdown-content a {
