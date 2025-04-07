@@ -73,10 +73,20 @@
     position: relative;
 }
 
+.tournament-section h2::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #4b8aff;
+    margin: 1rem auto 0;
+    border-radius: 2px;
+}
+
 /* Info Grid */
 .info-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
     margin-bottom: 3rem;
 }
@@ -84,23 +94,30 @@
 .info-card {
     background: rgba(31, 31, 31, 0.23);
     backdrop-filter: blur(10px);
-    padding: 1.5rem;
+    padding: 2rem;
     border-radius: 12px;
     text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: all 0.3s ease;
     border: 1px solid rgba(255, 255, 255, 0.21);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 300px;
 }
 
 .info-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    background: rgba(31, 31, 31, 0.4);
     cursor: pointer;
 }
 
+
 .info-card i {
-    font-size: 2rem;
+    font-size: 2.5rem;
     color: #4b8aff;
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s ease;
 }
 
 .info-card:hover i {
@@ -110,43 +127,47 @@
 }
 
 .info-card h3 {
-    font-size: 1.25rem;
-    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
     color: #fff;
+    position: relative;
+    padding-bottom: 0.5rem;
 }
 
-
+.info-card h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 2px;
+    background: #4b8aff;
+}
 .info-card ul {
     list-style-type: none;
     padding: 0;
-    text-align: left;
+    width: 100%;
+    margin-top: 1rem;
 }
 
 .info-card li {
-    justify-content: center;
     margin-bottom: 0.75rem;
     color: #b8b8b8;
-    position: relative;
-    text-decoration: none;
-    padding-left: 1.5rem;
     line-height: 1.6;
+    position: relative;
+    padding-left: 0;
+    text-align: center;
+}
+
+.info-card li::before {
+    content: "";
+    display: none;
 }
 
 /* Prize Pool Specific */
 .prize-card {
     background: linear-gradient(135deg, rgba(75,138,255,0.1) 0%, rgba(31,31,31,0.3) 100%);
-}
-
-.prize-card i {
-    color: #ffd700;
-}
-
-.prize-card:nth-child(2) i {
-    color: #c0c0c0;
-}
-
-.prize-card:nth-child(3) i {
-    color: #cd7f32;
 }
 
 /* Buttons */
