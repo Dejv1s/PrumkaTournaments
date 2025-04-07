@@ -80,11 +80,13 @@
 .card {
     background: rgba(31, 31, 31, 0.23);
     backdrop-filter: blur(10px);
-    padding: 1.5rem;
     border-radius: 12px;
     text-align: left;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: 1px solid rgba(255, 255, 255, 0.21);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
 .card:hover {
@@ -92,18 +94,32 @@
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
 }
 
-.card-header {
-    display: flex;
-    justify-content: flex-end;
-    margin-bottom: 1rem;
+.card-banner {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+.game-banner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.card:hover .game-banner {
+    transform: scale(1.05);
 }
 
 .status-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
     padding: 0.25rem 0.5rem;
     border-radius: 4px;
     font-size: 0.8rem;
     font-weight: bold;
     color: white;
+    z-index: 2; /* Ensure it's above the banner image */
 }
 
 .status-tag.upcoming {
@@ -117,15 +133,12 @@
 .status-tag.completed {
     background-color: #dc3545;
 }
-
-.card-icon {
-    text-align: center;
-    margin-bottom: 1rem;
-}
-
-.game-icon {
-    width: 60px;
-    height: 60px;
+/* card content */
+.card-content {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 .game-tags {
@@ -149,7 +162,15 @@
 .game-tag.team {
     background-color: #17a2b8;
 }
-
+.game-tag.cs2 {
+    background-color: #d7652c;
+}
+.game-tag.lol {
+    background-color: #58c124;
+}
+.game-tag.valorant {
+    background-color: #fa4454;
+}
 .card h3 {
     font-size: 1.5rem;
     margin-bottom: 0.75rem;
@@ -293,9 +314,6 @@
         gap: 1rem;
     }
 
-    .card {
-        padding: 1rem;
-    }
 
     .card h3 {
         font-size: 1.25rem;
@@ -310,15 +328,17 @@
         padding: 0.5rem 0.75rem;
     }
 
-    /* Game Icon */
-    .game-icon {
-        width: 50px;
-        height: 50px;
+    .card-banner {
+        height: 150px;
+    }
+    .card-content {
+        padding: 1rem;
     }
 
     /* Status Tags */
     .status-tag {
         font-size: 0.7rem;
+        padding: 0.2rem 0.4rem;
     }
 
     /* Game Tags */
