@@ -92,6 +92,7 @@
 .card:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
 }
 
 .card-banner {
@@ -313,7 +314,6 @@
         grid-template-columns: 1fr;
         gap: 1rem;
     }
-
 
     .card h3 {
         font-size: 1.25rem;
