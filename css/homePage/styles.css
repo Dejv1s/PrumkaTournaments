@@ -267,14 +267,12 @@
     color: white;
 }
 
-
 /* Cards */
 .cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
 }
-
 
 .card {
     background: rgba(31, 31, 31, 0.23);

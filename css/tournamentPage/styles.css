@@ -100,6 +100,7 @@
     width: 100%;
     height: 180px;
     overflow: hidden;
+    filter: blur(0.5px);
 }
 .game-banner {
     width: 100%;

@@ -86,32 +86,33 @@
 /* Info Grid */
 .info-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
     margin-bottom: 3rem;
 }
 
 .info-card {
-    background: rgba(31, 31, 31, 0.23);
-    backdrop-filter: blur(10px);
-    padding: 2rem;
-    border-radius: 12px;
+    background: linear-gradient(145deg, rgba(31, 31, 31, 0.25) 0%, rgba(31, 31, 31, 0.4) 100%);
+    backdrop-filter: blur(12px);
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
     text-align: center;
-    transition: all 0.3s ease;
-    border: 1px solid rgba(255, 255, 255, 0.21);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border: 1px solid rgba(75, 138, 255, 0.15);
     display: flex;
     flex-direction: column;
     align-items: center;
-    min-height: 300px;
+    min-height: 320px;
+    position: relative;
+    overflow: hidden;
 }
 
 .info-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-    background: rgba(31, 31, 31, 0.4);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(75, 138, 255, 0.3);
     cursor: pointer;
 }
-
 
 .info-card i {
     font-size: 2.5rem;
@@ -127,11 +128,12 @@
 }
 
 .info-card h3 {
-    font-size: 1.5rem;
+    font-size: 1.6rem;
     margin-bottom: 1.5rem;
     color: #fff;
     position: relative;
-    padding-bottom: 0.5rem;
+    padding-bottom: 0.75rem;
+    font-weight: 600;
 }
 
 .info-card h3::after {
@@ -140,36 +142,93 @@
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
-    width: 50px;
-    height: 2px;
-    background: #4b8aff;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #4b8aff, #336fe0);
+    border-radius: 3px;
 }
 .info-card ul {
     list-style-type: none;
     padding: 0;
     width: 100%;
-    margin-top: 1rem;
+    margin-top: 1.5rem;
+    text-align: left;
 }
 
 .info-card li {
-    margin-bottom: 0.75rem;
+    margin-bottom: 1rem;
     color: #b8b8b8;
     line-height: 1.6;
     position: relative;
-    padding-left: 0;
+    padding-left: 1.5rem;
+    text-align: left;
+    font-size: 1.05rem;
+}
+
+/* Prize Pool */
+.first-place li,
+.second-place li,
+.third-place li {
     text-align: center;
+    padding-left: 0;
 }
-
-.info-card li::before {
-    content: "";
-    display: none;
-}
-
-/* Prize Pool Specific */
 .prize-card {
     background: linear-gradient(135deg, rgba(75,138,255,0.1) 0%, rgba(31,31,31,0.3) 100%);
 }
+/* FIRST PLACE HOVER & DESIGN */
+.first-place {
+    background: linear-gradient(145deg, rgba(212, 175, 55, 0.1) 0%, rgba(31, 31, 31, 0.4) 100%);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
 
+.first-place i {
+    color: #ffd700;
+}
+
+.first-place:hover {
+    background: linear-gradient(145deg, rgba(212, 175, 55, 0.2) 0%, rgba(31, 31, 31, 0.5) 100%);
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.first-place:hover i {
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+/* SECOND PLACE HOVER & DESIGN */
+.second-place {
+    background: linear-gradient(145deg, rgba(192, 192, 192, 0.1) 0%, rgba(31, 31, 31, 0.4) 100%);
+    border: 1px solid rgba(192, 192, 192, 0.2);
+}
+
+.second-place i {
+    color: #c0c0c0;
+}
+
+.second-place:hover {
+    background: linear-gradient(145deg, rgba(192, 192, 192, 0.2) 0%, rgba(31, 31, 31, 0.5) 100%);
+    border-color: rgba(192, 192, 192, 0.4);
+}
+
+.second-place:hover i {
+    color: #c0c0c0;
+    text-shadow: 0 0 10px rgba(192, 192, 192, 0.5);
+}
+/* THIRD PLACE HOVER & DESIGN */
+.third-place {
+    background: linear-gradient(145deg, rgba(205, 127, 50, 0.1) 0%, rgba(31, 31, 31, 0.4) 100%);
+    border: 1px solid rgba(205, 127, 50, 0.2);
+}
+.third-place:hover {
+    background: linear-gradient(145deg, rgba(205, 127, 50, 0.2) 0%, rgba(31, 31, 31, 0.5) 100%);
+    border-color: rgba(205, 127, 50, 0.4);
+}
+.third-place i {
+    color: #cd7f32;
+}
+.third-place:hover i {
+    color: #cd7f32;
+    text-shadow: 0 0 10px rgba(205, 127, 50, 0.5);
+}
 /* Buttons */
 .buttons {
     display: flex;
@@ -238,12 +297,75 @@
 }
 
 /* Registration */
-.registration-closed {
-    font-size: 1.5rem;
+.registration-container {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(31, 31, 31, 0.3);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 75, 75, 0.2);
+}
+
+.registration-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.registration-status i {
+    font-size: 2rem;
     color: #ff4b4b;
-    margin-bottom: 1rem;
+    animation: registration_bounce 2s infinite;
+}
+@keyframes registration_bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+.registration-closed {
+    font-size: 1.8rem;
+    color: #ff4b4b;
+    margin-bottom: 1.5rem;
     font-weight: bold;
     text-align: center;
+    position: relative;
+    display: inline-block;
+    padding: 0.5rem 2rem;
+    background: rgba(255, 75, 75, 0.1);
+    border-radius: 8px;
+    animation: registration_pulse 2s infinite, registration_shake 0.5s ease-in-out;
+}
+
+@keyframes registration_pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(255, 75, 75, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0);
+    }
+}
+@keyframes registration_shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    20%, 60% {
+        transform: translateX(-5px);
+    }
+    40%, 80% {
+        transform: translateX(5px);
+    }
 }
 
 .registration-text {
@@ -313,6 +435,19 @@
 
     .info-grid {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .info-card {
+        min-height: auto;
+        padding: 1.5rem;
+    }
+    .registration-closed {
+        font-size: 1.4rem;
+        padding: 0.5rem 1rem;
+    }
+    .info-card li {
+        font-size: 1rem;
+        padding-left: 1.2rem;
     }
 
     .buttons {

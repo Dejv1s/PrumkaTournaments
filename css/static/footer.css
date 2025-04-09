@@ -58,7 +58,6 @@ footer {
     color: white;
     text-decoration: none;
     font-size: 14px;
-    transition: opacity 0.3s ease;
 }
 
 .footer-link:hover {
