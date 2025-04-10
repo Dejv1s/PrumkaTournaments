@@ -73,15 +73,6 @@
     position: relative;
 }
 
-.tournament-section h2::after {
-    content: "";
-    display: block;
-    width: 100px;
-    height: 4px;
-    background: #4b8aff;
-    margin: 1rem auto 0;
-    border-radius: 2px;
-}
 
 /* Info Grid */
 .info-grid {
