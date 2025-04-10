@@ -7,15 +7,28 @@ document.addEventListener('DOMContentLoaded', function () {
     let translateX = 0;
     let autoSlideInterval;
     const groupCount = sponsorCards.children.length;
+    let isTransitioning = false;
+    let lastSlideTime = Date.now();
+    let dragStartTime = 0;
 
     // Function to move the carousel
     function moveCarousel(index) {
+        if (isTransitioning) return;
+
+        isTransitioning = true;
         currentIndex = index;
         const groupWidth = sponsorCards.children[0].offsetWidth;
         translateX = -index * groupWidth;
+
         sponsorCards.style.transition = 'transform 0.3s ease';
         sponsorCards.style.transform = `translateX(${translateX}px)`;
         updateActiveTitle(index);
+
+        lastSlideTime = Date.now();
+
+        sponsorCards.addEventListener('transitionend', () => {
+            isTransitioning = false;
+        }, { once: true });
     }
 
     // Function to update active title
@@ -28,6 +41,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // Add click event listeners to group titles
     groupTitles.forEach((title, index) => {
         title.addEventListener('click', () => {
+            if (isTransitioning) return;
             resetAutoSlide();
             moveCarousel(index);
         });
@@ -35,8 +49,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Function to handle drag start
     function handleDragStart(clientX) {
+        if (isTransitioning) return;
+
         startX = clientX;
         isDragging = true;
+        dragStartTime = Date.now();
         sponsorCards.style.transition = 'none';
         sponsorCards.style.cursor = 'grabbing';
         clearInterval(autoSlideInterval);
@@ -44,7 +61,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Function to handle dragging
     function handleDragMove(clientX) {
-        if (!isDragging) return;
+        if (!isDragging || isTransitioning) return;
         const currentX = clientX;
         const diff = startX - currentX;
         sponsorCards.style.transform = `translateX(${translateX - diff}px)`;
@@ -52,49 +69,72 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Function to handle drag end
     function handleDragEnd(clientX) {
-        if (!isDragging) return;
+        if (!isDragging || isTransitioning) return;
+
         const endX = clientX;
         const diff = startX - endX;
-        let newIndex = currentIndex;
+        const dragDuration = Date.now() - dragStartTime;
+        const velocity = diff / dragDuration;
 
-        if (diff > 50) { // Swipe left
+        let newIndex = currentIndex;
+        const threshold = Math.max(50, sponsorCards.offsetWidth * 0.1); // Dynamic threshold
+
+        if (diff > threshold || velocity > 0.3) { // Swipe left
             newIndex = (currentIndex + 1) % groupCount;
-        } else if (diff < -50) { // Swipe right
+        } else if (diff < -threshold || velocity < -0.3) { // Swipe right
             newIndex = (currentIndex - 1 + groupCount) % groupCount;
         }
 
         moveCarousel(newIndex);
         isDragging = false;
         sponsorCards.style.cursor = 'grab';
-        startAutoSlide();
+        resetAutoSlide();
     }
 
     // Function to reset and restart auto-slide
     function resetAutoSlide() {
         clearInterval(autoSlideInterval);
-        startAutoSlide();
+
+        // Calculate time remaining until next slide should happen
+        const timeSinceLastSlide = Date.now() - lastSlideTime;
+        const timeRemaining = Math.max(0, 5000 - timeSinceLastSlide);
+
+        // Start a fresh interval after the remaining time
+        setTimeout(() => {
+            startAutoSlide();
+        }, timeRemaining);
     }
 
     // Function to start auto-slide
     function startAutoSlide() {
+        // Clear any existing interval first
+        clearInterval(autoSlideInterval);
+
+        // Move to next slide immediately
+        const nextIndex = (currentIndex + 1) % groupCount;
+        moveCarousel(nextIndex);
+
+        // Then set regular interval
         autoSlideInterval = setInterval(() => {
-            const nextIndex = (currentIndex + 1) % groupCount;
-            moveCarousel(nextIndex);
+            if (!isTransitioning && !isDragging) {
+                const nextIndex = (currentIndex + 1) % groupCount;
+                moveCarousel(nextIndex);
+            }
         }, 5000);
     }
 
     // Touch events
     sponsorCards.addEventListener('touchstart', (e) => {
         handleDragStart(e.touches[0].clientX);
-    });
+    }, { passive: true });
 
     sponsorCards.addEventListener('touchmove', (e) => {
         handleDragMove(e.touches[0].clientX);
-    });
+    }, { passive: true });
 
     sponsorCards.addEventListener('touchend', (e) => {
         handleDragEnd(e.changedTouches[0].clientX);
-    });
+    }, { passive: true });
 
     // Mouse events
     sponsorCards.addEventListener('mousedown', (e) => {
@@ -113,7 +153,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (isDragging) {
             isDragging = false;
             moveCarousel(currentIndex);
-            startAutoSlide();
+            resetAutoSlide();
         }
     });
 
@@ -136,7 +176,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     carouselContainer.addEventListener('mouseleave', () => {
-        startAutoSlide();
+        resetAutoSlide();
     });
 
     // Set initial state
