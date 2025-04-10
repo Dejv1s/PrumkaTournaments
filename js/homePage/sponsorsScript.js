@@ -10,9 +10,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Function to move the carousel
     function moveCarousel(index) {
-        // Ensure index stays within bounds
-        index = Math.max(0, Math.min(index, groupCount - 1));
-
         currentIndex = index;
         const groupWidth = sponsorCards.children[0].offsetWidth;
         translateX = -index * groupWidth;
@@ -61,9 +58,9 @@ document.addEventListener('DOMContentLoaded', function () {
         let newIndex = currentIndex;
 
         if (diff > 50) { // Swipe left
-            newIndex = Math.min(currentIndex + 1, groupCount - 1);
+            newIndex = (currentIndex + 1) % groupCount;
         } else if (diff < -50) { // Swipe right
-            newIndex = Math.max(currentIndex - 1, 0);
+            newIndex = (currentIndex - 1 + groupCount) % groupCount;
         }
 
         moveCarousel(newIndex);
@@ -115,7 +112,7 @@ document.addEventListener('DOMContentLoaded', function () {
     sponsorCards.addEventListener('mouseleave', () => {
         if (isDragging) {
             isDragging = false;
-            moveCarousel(currentIndex); // Return to current position
+            moveCarousel(currentIndex);
             startAutoSlide();
         }
     });
