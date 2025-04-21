@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
     let isTransitioning = false;
     let lastSlideTime = Date.now();
     let nextSlideTime = lastSlideTime + 5000;
+    let isPageVisible = true;
 
     // Function to move the carousel
     function moveCarousel(index) {
@@ -29,7 +30,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
         teamCards.addEventListener('transitionend', () => {
             isTransitioning = false;
-            scheduleNextSlide();
+            if (isPageVisible) {
+                scheduleNextSlide();
+            }
         }, { once: true });
     }
 
@@ -45,7 +48,9 @@ document.addEventListener('DOMContentLoaded', function () {
             if (isTransitioning) return;
             clearTimeout(autoSlideTimeout);
             moveCarousel(index);
-            scheduleNextSlide();
+            if (isPageVisible) {
+                scheduleNextSlide();
+            }
         });
     });
 
@@ -87,19 +92,49 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function scheduleNextSlide() {
-        if (isDragging || isTransitioning) return;
+        if (isDragging || isTransitioning || !isPageVisible) return;
 
         clearTimeout(autoSlideTimeout);
         const now = Date.now();
         const timeUntilNextSlide = Math.max(0, nextSlideTime - now);
 
         autoSlideTimeout = setTimeout(() => {
-            if (!isDragging && !isTransitioning) {
+            if (!isDragging && !isTransitioning && isPageVisible) {
                 const nextIndex = (currentIndex + 1) % groupCount;
                 moveCarousel(nextIndex);
             }
         }, timeUntilNextSlide);
     }
+
+    // Page Visibility API - Handle tab switching and page visibility
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+            // Page is now hidden (user switched tabs or minimized window)
+            isPageVisible = false;
+            clearTimeout(autoSlideTimeout);
+        } else {
+            // Page is now visible again
+            isPageVisible = true;
+            // Reset the timer
+            lastSlideTime = Date.now();
+            nextSlideTime = lastSlideTime + 5000;
+            // Schedule the next slide
+            scheduleNextSlide();
+        }
+    });
+
+    // Handle window blur/focus events as a fallback for older browsers
+    window.addEventListener('blur', () => {
+        isPageVisible = false;
+        clearTimeout(autoSlideTimeout);
+    });
+
+    window.addEventListener('focus', () => {
+        isPageVisible = true;
+        lastSlideTime = Date.now();
+        nextSlideTime = lastSlideTime + 5000;
+        scheduleNextSlide();
+    });
 
     // Touch events
     teamCards.addEventListener('touchstart', (e) => {
@@ -154,6 +189,22 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     carouselContainer.addEventListener('mouseleave', () => {
-        scheduleNextSlide();
+        if (isPageVisible) {
+            scheduleNextSlide();
+        }
+    });
+
+    // Handle page resize to ensure correct positioning
+    window.addEventListener('resize', () => {
+        // Recalculate position without animation
+        teamCards.style.transition = 'none';
+        const groupWidth = teamCards.children[0].offsetWidth;
+        translateX = -currentIndex * groupWidth;
+        teamCards.style.transform = `translateX(${translateX}px)`;
+
+        // Re-enable transition after a short delay
+        setTimeout(() => {
+            teamCards.style.transition = 'transform 0.3s ease';
+        }, 50);
     });
 });
