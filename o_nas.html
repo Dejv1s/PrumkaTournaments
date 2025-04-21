@@ -35,6 +35,7 @@
     <!-- JS -->
     <script src="js/static/loader.js" defer></script>
     <script src="js/static/navbarDropdown.js" defer></script>
+    <script src="js/aboutPage/teamScript.js" defer></script>
 </head>
 <body>
 <!-- Loader -->
@@ -138,110 +139,215 @@
         <!-- Team Section -->
         <div class="team-section">
             <h2>NÁŠ TÝM</h2>
-            <div class="team-cards">
-                <!-- Team Member 1 -->
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Mgr. Jaromír Vaníček</h3>
-                    <p>Hlavní organizátor</p>
-                    <p>Zakladatel</p>
-                </div>
 
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Zdeněk Horák</h3>
-                    <p>Zakladatel</p>
-                    <p>Hlavní organizátor</p>
-                    <p>Web Developer</p>
-                    <a href="https://instagram.com/zdenek._horak" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
+            <!-- Group Titles -->
+            <div class="team-group-titles">
+                <h3 class="team-group-title active" data-index="0">Zakladatelé</h3>
+                <h3 class="team-group-title" data-index="1">Organizátoři</h3>
+                <h3 class="team-group-title" data-index="2">Administrátoři</h3>
+            </div>
 
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>David Stuchlík</h3>
-                    <p>Zakladatel</p>
-                    <p>Hlavní organizátor</p>
-                    <p>Web Developer</p>
-                    <p>Valorant Administrátor</p>
-                    <a href="https://instagram.com/dejvis._" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
+            <!-- Team Cards Carousel -->
+            <div class="team-carousel">
+                <div class="team-cards">
+                    <!-- Group 1 - Founders -->
+                    <div class="team-group">
 
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Daniel Zbihlej</h3>
-                    <p>Zakladatel</p>
-                    <p>Hlavní organizátor</p>
-                    <p>CS2 Administátor</p>
-                    <p>Twitch.tv Komentátor</p>
-                    <a href="https://instagram.com/zbihlejdaniel" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Tomáš Havlík</h3>
-                    <p>Zakladatel</p>
-                    <p>CS2 Administrátor</p>
-                    <p>Twitch.tv Komentátor</p>
-                    <a href="https://instagram.com/tomashavlik_10" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Adam Čermák</h3>
-                    <p>LoL Administrátor</p>
-                    <p>Twitch.tv Komentátor</p>
-                    <a href="https://instagram.com/adamcaucau" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Filip Vaněček</h3>
-                    <p>LoL Administrátor</p>
-                    <p>CS2 Administrátor</p>
-                    <a href="https://instagram.com/prejfilipp" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Vojtěch Florek</h3>
-                    <p>LoL Administrátor</p>
-                    <p>Twitch.tv Komentátor</p>
-                    <a href="https://instagram.com/vojta_2321" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Tomáš Martínek</h3>
-                    <p>LoL Administrátor</p>
-                    <p>Twitch.tv Komentátor</p>
-                    <a href="https://instagram.com/toma.smartinek" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Jaromír Kadavý</h3>
-                    <p>CS2 Administrátor</p>
-                    <a href="https://instagram.com/mirakadavycz" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <div class="team-card">
-                    <i class="fas fa-user-tie team-icon"></i>
-                    <h3>Martin Línek</h3>
-                    <p>CS2 Administrátor</p>
-                    <a href="https://www.instagram.com/mroknegros/" target="_blank" class="instagram-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Mgr. Jaromír Vaníček</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Mgr. Jaromír Vaníček</p>
+                                    <p>Zakladatel</p>
+                                    <p>Organizátor</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Zdeněk Horák</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Zdeněk Horák</p>
+                                    <p>Zakladatel</p>
+                                    <p>Organizátor</p>
+                                    <p>Web Developer</p>
+                                    <a href="https://instagram.com/zdenek._horak" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Tomáš Havlík</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Tomáš Havlík</p>
+                                    <p>Zakladatel</p>
+                                    <p>CS2 Administrátor</p>
+                                    <p>Twitch.tv Komentátor</p>
+                                    <a href="https://instagram.com/tomashavlik_10" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Group 2 - Organizátoři -->
+                    <div class="team-group">
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">David Stuchlík</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">David Stuchlík</p>
+                                    <p>Valorant Administrátor</p>
+                                    <p>Marketing Manager</p>
+                                    <p>Web Developer</p>
+                                    <a href="https://instagram.com/dejvis._" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Daniel Zbihlej</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Daniel Zbihlej</p>
+                                    <p>CS2 Administrátor</p>
+                                    <p>Twitch.tv Komentátor</p>
+                                    <a href="https://www.instagram.com/zbihlejdaniel/" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Group 3 - Administrátoři -->
+                    <div class="team-group">
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Adam Čermák</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Adam Čermák</p>
+                                    <p>LoL Administrátor</p>
+                                    <p>Twitch.tv Komentátor</p>
+                                    <a href="https://www.instagram.com/adamcaucau/" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Martin Línek</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Martin Línek</p>
+                                    <p>CS2 Administrátor</p>
+                                    <a href="https://www.instagram.com/mroknegros/" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Tomáš Martínek</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Tomáš Martínek</p>
+                                    <p>LoL Administrátor</p>
+                                    <p>Twitch.tv Komentátor</p>
+                                    <a href="https://www.instagram.com/toma.smartinek/" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Jaromír Kadavý</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Tomáš Martínek</p>
+                                    <p>LoL Administrátor</p>
+                                    <p>CS2 Administrátor</p>
+                                    <a href="https://www.instagram.com/mirakadavycz/" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Filip Vaněček</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Filip Vaněček</p>
+                                    <p>LoL Administrátor</p>
+                                    <p>CS2 Administrátor</p>
+                                    <p>Valorant Administrátor</p>
+                                    <a href="https://www.instagram.com/prejfilipp/" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-user-tie team-icon"></i>
+                                    <p class="title">Vojtěch Florek</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <p class="title">Vojtěch Florek</p>
+                                    <p>LoL Administrátor</p>
+                                    <p>Twitch.tv Komentátor</p>
+                                    <a href="https://www.instagram.com/vojta_2321/" target="_blank" class="instagram-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>

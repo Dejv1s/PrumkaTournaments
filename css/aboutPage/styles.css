@@ -138,80 +138,169 @@
     margin-bottom: 2rem;
 }
 
-.team-cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+/* Team Group Titles */
+.team-group-titles {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
     gap: 2rem;
+    flex-wrap: wrap;
 }
 
-.team-card {
-    background: rgba(31, 31, 31, 0.23);
-    backdrop-filter: blur(10px);
-    padding: 1.5rem;
-    border-radius: 12px;
+.team-group-title {
+    font-size: 1.5rem;
+    color: #b8b8b8;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.team-group-title:hover {
+    color: white;
+}
+
+.team-group-title.active {
+    color: #4b8aff;
+    font-weight: bold;
+}
+
+.team-group-title.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 3px;
+    background-color: #4b8aff;
+    border-radius: 3px;
+}
+
+/* Team Carousel */
+.team-carousel {
+    position: relative;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.team-cards {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.team-group {
+    flex: 0 0 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+/* Flip Card Styles */
+.flip-card {
+    background-color: transparent;
+    width: 190px;
+    height: 254px;
+    perspective: 1000px;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 1rem;
+}
+
+.title {
+    font-size: 1.5em;
+    font-weight: 700;
     text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid rgba(255, 255, 255, 0.21);
+    margin-bottom: 0.5rem;
+    color: white;
 }
 
-.team-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
     cursor: pointer;
 }
 
+.flip-card-front, .flip-card-back {
+    box-shadow: 0 8px 14px 0 rgba(0,0,0,0.2);
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.21);
+    border-radius: 12px;
+    padding: 1rem;
+    background: rgba(31, 31, 31, 0.23);
+    backdrop-filter: blur(10px);
+}
+
+.flip-card-front {
+    color: white;
+}
+
+.flip-card-back {
+    color: white;
+    transform: rotateY(180deg);
+    background: rgba(31, 31, 31, 0.4);
+}
+
+/* Team Icon */
 .team-icon {
     font-size: 2rem;
     margin-bottom: 1rem;
-    color: #ffffff;
+    color: #4b8aff;
+    transition: color 0.3s ease, transform 0.3s ease;
 }
-.team-card:hover .team-icon {
-        color: #c9c9c9;
-        transform: scale(1.1);
-        transition: transform 0.3s ease 0s, color 0.3s ease 0s;
+
+.flip-card:hover .team-icon {
+    color: #336fe0;
+    transform: scale(1.1);
 }
-.team-card h3 {
-    font-size: 1.5rem;
+
+/* Card Content */
+.flip-card p {
+    font-size: 1rem;
+    color: #b8b8b8;
+    margin: 0.25rem 0;
+}
+
+.flip-card p.title {
+    color: white;
     margin-bottom: 0.5rem;
 }
 
-.team-card p {
-    font-size: 1rem;
-    color: #b8b8b8;
-}
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
-}
-/* Add this to your existing CSS */
+/* Instagram Link */
 .instagram-link {
     display: inline-block;
-    margin-top: 1rem;
+    margin-top: 0.5rem;
     color: #ffffff;
     font-size: 1.5rem;
     transition: color 0.3s ease;
+    position: absolute;
+    bottom: 0.5rem;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .instagram-link:hover {
     color: #c13584;
 }
 
-.team-card {
-    position: relative;
-    padding-bottom: 3rem;
-}
 
-.team-card .instagram-link {
-    position: absolute;
-    bottom: 1rem;
-    left: 50%;
-    transform: translateX(-50%);
-}
 /* Mobile Styles */
 @media (max-width: 768px) {
     /* Header Background */
@@ -276,33 +365,38 @@
         font-size: 0.9rem;
     }
 
-    /* Team Section */
     .team-section h2 {
         font-size: 2rem;
         margin-bottom: 1.5rem;
     }
 
-    .team-cards {
-        grid-template-columns: 1fr;
+    .team-group-titles {
         gap: 1rem;
     }
 
-    .team-card {
-        padding-bottom: 2.5rem;
+    .team-group-title {
+        font-size: 1.2rem;
+        padding: 0.3rem 0.8rem;
     }
-    .instagram-link {
-        font-size: 1.25rem;
-        bottom: 0.5rem;
+
+    .team-group {
+        gap: 1rem;
     }
+
+    .flip-card {
+        width: 150px;
+        height: 220px;
+    }
+
+    .title {
+        font-size: 1.2em;
+    }
+
     .team-icon {
         font-size: 1.5rem;
     }
 
-    .team-card h3 {
+    .instagram-link {
         font-size: 1.25rem;
-    }
-
-    .team-card p {
-        font-size: 0.9rem;
     }
 }
