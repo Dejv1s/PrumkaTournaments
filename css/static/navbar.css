@@ -206,8 +206,8 @@ body.nav-open {
 
     .dropdown.open .dropdown-content {
         display: block;
+        border: none;
     }
-
     .dropdown-content a {
         padding: 0.5rem 0;
     }

@@ -350,9 +350,15 @@
     }
 
     .about-card {
-        padding: 1rem;
+        min-height: 180px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
     }
-
+    .cards-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
     .card-icon {
         font-size: 1.5rem;
     }
@@ -363,6 +369,11 @@
 
     .about-card p {
         font-size: 0.9rem;
+        line-height: 1.4;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        hyphens: auto;
+        margin-top: auto;
     }
 
     .team-section h2 {
@@ -384,8 +395,8 @@
     }
 
     .flip-card {
-        width: 150px;
-        height: 220px;
+        width: 140px;
+        height: 200px;
     }
 
     .title {
