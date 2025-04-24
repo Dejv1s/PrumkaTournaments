@@ -329,6 +329,8 @@
     .logo-and-cards {
         flex-direction: column;
         gap: 2rem;
+        justify-content: center;
+        align-items: center;
     }
 
 
@@ -353,6 +355,7 @@
     .about-card {
         min-height: 180px;
         display: flex;
+        width: 100%;
         flex-direction: column;
         justify-content: space-between;
     }
