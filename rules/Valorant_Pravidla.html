@@ -5,18 +5,18 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#4b8aff">
-    <title>Pozvané školy | Průmka Tournaments</title>
-    <meta name="description" content="Seznam pozvaných škol pro účast v Průmka Tournaments.">
+    <title>VALORANT Pravidla | Průmka Tournaments</title>
+    <meta name="description" content="Oficiální pravidla pro turnaje VALORANT na Průmka Tournaments.">
     <meta name="author" content="Průmka Tournaments">
     <!-- FACEBOOK / OPENGRAPH -->
-    <meta property="og:url" content="https://prumkatournaments.eu/pozvané_školy.html" />
-    <meta property="og:title" content="Pozvané školy | Průmka Tournaments" />
-    <meta property="og:description" content="Seznam pozvaných škol pro účast v Průmka Tournaments." />
+    <meta property="og:url" content="https://prumkatournaments.eu/VALORANT_pravidla.html" />
+    <meta property="og:title" content="VALORANT Pravidla | Průmka Tournaments" />
+    <meta property="og:description" content="Oficiální pravidla pro turnaje VALORANT na Průmka Tournaments." />
     <meta property="og:site_name" content="Průmka Tournaments" />
     <meta property="fb:app_id" content="3c0fa6" />
     <meta property="og:locale" content="cs_CZ" />
     <!--  Twitter Cards-->
-    <meta name="twitter:card" content="Seznam pozvaných škol pro účast v Průmka Tournaments.">
+    <meta name="twitter:card" content="Oficiální pravidla pro turnaje VALORANT na Průmka Tournaments.">
     <meta name="twitter:site" content="@prumkatournaments">
     <!-- FAV ICON -->
     <link rel="icon" href="../images/others/logo.png" sizes="62x62" type="image/png">
@@ -27,11 +27,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <!-- CSS -->
+    <link rel="stylesheet" href="../css/rulesPages/Valorant_Pravidla.css">
     <link rel="stylesheet" href="../css/static/base.css">
     <link rel="stylesheet" href="../css/static/loader.css">
     <link rel="stylesheet" href="../css/static/navbar.css">
     <link rel="stylesheet" href="../css/static/footer.css">
-    <link rel="stylesheet" href="../css/pozvane_SkolyPage/styles.css">
     <!-- JS -->
     <script src="../js/static/loader.js" defer></script>
     <script src="../js/static/navbarDropdown.js" defer></script>
@@ -57,28 +57,28 @@
             </div>
             <ul class="nav-links" id="nav-links">
                 <li><a href="../index.html">DOMŮ</a></li>
-                <li><a href="../turnaje/index.html">TURNAJE</a></li>
+                <li><a href="../turnaje.html">TURNAJE</a></li>
                 <li class="dropdown">
                     <a href="#">O NÁS</a>
                     <div class="dropdown-content">
-                        <a href="../faq/index.html">FAQ</a>
-                        <a href="../o_nas/index.html">O NÁS</a>
-                        <a href="../kontakt/index.html">KONTAKT</a>
+                        <a href="../faq.html">FAQ</a>
+                        <a href="../o_nas.html">O NÁS</a>
+                        <a href="../kontakt.html">KONTAKT</a>
                     </div>
                 </li>
                 <li class="dropdown">
                     <a href="#">DOKUMENTY</a>
                     <div class="dropdown-content">
-                        <a href="index.html">POZVANÉ ŠKOLY</a>
-                        <a href="../dokumenty/index.html">SOUHLAS ZÁKONNÉHO ZÁSTUPCE</a>
+                        <a href="../pozvane_skoly.html">POZVANÉ ŠKOLY</a>
+                        <a href="../dokumenty.html">SOUHLAS ZÁKONNÉHO ZÁSTUPCE</a>
                     </div>
                 </li>
                 <li class="dropdown">
                     <a href="#">PRAVIDLA TURNAJŮ</a>
                     <div class="dropdown-content">
-                        <a href="../rules/cs2_pravidla/index.html">CS2 Pravidla</a>
-                        <a href="../rules/lol_pravidla/index.html">LoL Pravidla</a>
-                        <a href="../rules/valorant_pravidla/index.html">Valorant Pravidla</a>
+                        <a href="CS2_Pravidla.html">CS2 Pravidla</a>
+                        <a href="LoL_Pravidla.html">LoL Pravidla</a>
+                        <a href="Valorant_Pravidla.html">Valorant Pravidla</a>
                     </div>
                 </li>
             </ul>
@@ -87,29 +87,61 @@
 
     <section class="hero">
         <div class="hero-content">
-            <h1>Pozvané školy</h1>
-            <p>Seznam škol pozvaných k účasti v našich turnajích.</p>
+            <h1>VALORANT Pravidla</h1>
+            <p>Oficiální pravidla pro účast v turnajích VALORANT</p>
         </div>
     </section>
 </div>
 
-<!-- Pozvané školy Section -->
-<section class="pozvané-školy">
-    <div class="pozvané-školy-content">
-        <!-- Title -->
-        <h2>Seznam pozvaných škol</h2>
-        <p class="description">Není Vaše škola na seznamu? Napište nám a můžeme ji přidat.</p>
-
-        <!-- PDF Container for Desktop -->
-        <div class="pdf-container">
-            <iframe src="../pdfs/Others/seznam_skol.pdf" width="100%" height="600px"></iframe>
+<!-- Rules Section -->
+<section class="rules">
+    <div class="rules-content">
+        <div class="rules-info">
+            <h2>Základní informace</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Sestavy týmů</h3>
+                    <p>Každý tým musí mít 5 hráčů. Všichni hráči musí mít vlastní Riot účet v dobrém stavu.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Formát turnaje</h3>
+                    <p>Turnaj se hraje na formát BO1 ve skupinové fázi a BO3 v playoff. Mapový veto systém.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Map pool</h3>
+                    <p>Dostupné mapy: Abyss, Bind, Haven, Fracture, Lotus, Pearl, Split.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Fair play</h3>
+                    <p>Zakázány jsou všechny formy toxicity, trollingu a jakékoli formy podvádění.</p>
+                </div>
+            </div>
         </div>
 
-        <!-- Download Button for Mobile -->
-        <div class="download-button">
-            <a href="../pdfs/Others/seznam_skol.pdf" download="seznam_skol.pdf">
-                <i class="fas fa-download"></i> Stáhnout PDF
-            </a>
+        <div class="rules-document">
+            <h2>Pravidla turnaje</h2>
+            <p>Kompletní pravidla pro turnaje VALORANT budou k dispozici v blízké době. Jakmile budou připravena, najdete je níže v PDF dokumentu.</p>
+
+            <div class="coming-soon">
+                <p>PRAVIDLA JSOU MOMENTÁLNĚ V PŘÍPRAVĚ</p>
+                <p>Děkujeme za pochopení</p>
+            </div>
+
+            <!-- This will be uncommented when rules are ready -->
+            <!--
+            <div class="pdf-container">
+                <iframe src="../pdfs/VALORANT/VALORANT_pravidla_Main_Tournaments.pdf" width="100%" height="600px"></iframe>
+            </div>
+            <div class="download-button">
+                <a href="../pdfs/VALORANT/VALORANT_pravidla_Main_Tournaments.pdf" download="VALORANT_pravidla_Main_Tournaments.pdf">
+                    <i class="fas fa-download"></i> Stáhnout PDF
+                </a>
+            </div>
+            -->
         </div>
     </div>
 </section>
