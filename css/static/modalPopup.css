@@ -22,9 +22,10 @@
     padding: 20px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
     border: 1px solid var(--primary-color);
-    z-index: 1000;
+    z-index: 10000;
     transform: translateY(150%);
     transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+
 }
 
 .announcement-modal.active {
@@ -97,7 +98,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    z-index: 999;
+    z-index: 10000;
     cursor: pointer;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
     transition: all 0.3s ease;
