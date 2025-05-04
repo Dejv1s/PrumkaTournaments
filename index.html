@@ -30,12 +30,14 @@
     <link rel="stylesheet" href="css/homePage/styles.css">
     <link rel="stylesheet" href="css/static/base.css">
     <link rel="stylesheet" href="css/static/loader.css">
+    <link rel="stylesheet" href="css/static/modalPopup.css">
     <link rel="stylesheet" href="css/static/navbar.css">
     <link rel="stylesheet" href="css/static/footer.css">
 
     <!-- JS -->
     <script src="js/homePage/mouse-indicator.js" defer></script>
     <script src="js/homePage/sponsorsScript.js" defer></script>
+    <script src="js/homePage/modalPopup.js" defer></script>
     <script src="js/static/loader.js" defer></script>
     <script src="js/static/navbarDropdown.js" defer></script>
 
@@ -45,6 +47,37 @@
 <div id="loader">
     <img src="images/others/logo.png" alt="Logo" class="loader-logo">
 </div>
+
+<!-- Announcement Modal System -->
+<div class="announcement-system">
+    <!-- Main Modal -->
+    <div class="announcement-modal" id="announcement-modal">
+        <button class="announcement-close" id="announcement-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="announcement-content">
+            <h3>SCHÁNÍME CS2 KOMENTÁTORA!</h3>
+            <p>Hledáme nadšeného CS2 komentátora pro naše esportové turnaje. Pokud máš rád CS2 a umíš nadchnout publikum, připoj se k nám!</p>
+            <p>Více informací najdeš na našem Discordu.</p>
+            <a href="https://dsc.gg/prumkatournaments" target="_blank" class="announcement-button">
+                <i class="fab fa-discord"></i> Přejít na Discord
+            </a>
+        </div>
+    </div>
+
+    <!-- Minimized Tab -->
+    <div class="announcement-tab" id="announcement-tab">
+        <div class="tab-message">
+            <i class="fas fa-bullhorn"></i>
+            <span>SCHÁNÍME CS2 KOMENTÁTORA</span>
+        </div>
+        <button class="tab-expand" id="tab-expand">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </div>
+</div>
+
+<!-- Header Section -->
 <div class="header-background">
     <nav class="navbar">
         <div class="nav-content">

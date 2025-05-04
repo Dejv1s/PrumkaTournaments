@@ -1,0 +1,171 @@
+/* ======================= */
+/* ANNOUNCEMENT SYSTEM CSS */
+/* ======================= */
+
+.announcement-system {
+    --primary-color: #4b8aff;
+    --discord-color: #5865f2;
+    --text-color: #ffffff;
+    --bg-color: #0d0e10;
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Main Modal Styles */
+.announcement-modal {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 350px;
+    max-width: 90%;
+    background: var(--bg-color);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--primary-color);
+    z-index: 1000;
+    transform: translateY(150%);
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.announcement-modal.active {
+    transform: translateY(0);
+}
+
+.announcement-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    color: #b8b8b8;
+    font-size: 1.2rem;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+.announcement-close:hover {
+    color: var(--text-color);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.announcement-content h3 {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.announcement-content p {
+    color: #b8b8b8;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.announcement-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--discord-color);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: all 0.2s ease;
+}
+
+.announcement-button:hover {
+    background: #4752c4;
+    transform: translateY(-2px);
+}
+
+/* Minimized Tab Styles */
+.announcement-tab {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--primary-color);
+    border-radius: 8px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 999;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.announcement-tab.hidden {
+    transform: translateY(150%);
+}
+
+.tab-message {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.tab-message i {
+    font-size: 1rem;
+}
+
+.tab-expand {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.announcement-tab:hover {
+    background: #3a7aff;
+}
+
+/* Animation when minimized */
+@keyframes pulse-glow {
+    0% { box-shadow: 0 0 0 0 rgba(75, 138, 255, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(75, 138, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(75, 138, 255, 0); }
+}
+
+.announcement-tab.pulse {
+    animation: pulse-glow 2s infinite;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .announcement-modal {
+        width: 90%;
+        max-width: 90%;
+        bottom: 70px;
+        right: 5%;
+    }
+
+    .announcement-tab {
+        bottom: 15px;
+        right: 15px;
+        padding: 8px 12px;
+    }
+
+    .tab-message span {
+        display: none;
+    }
+
+    .tab-message i {
+        font-size: 1.2rem;
+    }
+}
