@@ -91,12 +91,13 @@
 .contact-card {
     background: rgba(31, 31, 31, 0.23);
     backdrop-filter: blur(10px);
-    padding: 2rem;
+    padding: 2rem 1rem;
     border-radius: 12px;
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: 1px solid rgba(255, 255, 255, 0.21);
     width: 300px;
+
 }
 
 .contact-card:hover {
@@ -122,16 +123,19 @@
 }
 
 .contact-card p {
-    font-size: 1rem;
-    color: #b8b8b8;
+    text-align: center;
+    width: 100%;
+    margin: 0;
 }
 
 .contact-card a {
+    display: inline-block;  /* Changed from block to inline-block */
+    text-align: center;
     color: #5865F2;
     text-decoration: none;
     transition: opacity 0.3s ease;
+    margin: 0 auto;  /* This will center the inline-block element */
 }
-
 .contact-card a:hover {
     opacity: 0.8;
     cursor: pointer;

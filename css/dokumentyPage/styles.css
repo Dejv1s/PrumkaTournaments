@@ -123,7 +123,16 @@
     transition: background-color 0.3s ease;
 }
 
+.description a {
+    color: #5865F2;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
 
+.description a:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
 .download-button a:hover {
     background-color: #333;
 }
