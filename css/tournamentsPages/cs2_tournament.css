@@ -97,6 +97,12 @@
     position: relative;
     overflow: hidden;
 }
+.info-card h4 {
+    font-size: 1.4rem;
+    margin: 0.5rem 0;
+    color: #fff;
+    font-weight: 600;
+}
 
 .info-card:hover {
     transform: translateY(-8px) scale(1.02);
@@ -155,6 +161,12 @@
     text-align: center;
     font-size: 1.05rem;
 
+}
+
+.info-card p {
+    color: #b8b8b8;
+    margin-bottom: 1rem;
+    font-size: 1rem;
 }
 
 .prize-card {
@@ -317,19 +329,19 @@
     }
 }
 .registration-closed {
-    font-size: 1.8rem;
-    color: #ff4b4b;
-    margin-bottom: 1.5rem;
-    font-weight: bold;
-    text-align: center;
-    position: relative;
-    display: inline-block;
-    padding: 0.5rem 2rem;
-    background: rgba(255, 75, 75, 0.1);
-    border-radius: 8px;
-    animation: registration_pulse 2s infinite, registration_shake 0.5s ease-in-out;
+    background: rgba(75, 138, 255, 0.1);
+    color: #4b8aff;
+    animation: none;
 }
 
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
 @keyframes registration_pulse {
     0% {
         box-shadow: 0 0 0 0 rgba(255, 75, 75, 0.4);
