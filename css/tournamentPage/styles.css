@@ -28,7 +28,7 @@
     background-position: top;
     background-repeat: no-repeat;
     filter: brightness(0.5) blur(5px);
-    background-image: url("/images/backgrounds/TournamentPage/tournamentHeader.webp");
+    background-image: url("../../images/backgrounds/TournamentPage/tournamentHeader.webp");
     z-index: 1;
 }
 

@@ -28,7 +28,7 @@
     background-position: top;
     background-repeat: no-repeat;
     filter: brightness(0.5) blur(5px);
-    background-image: url("/images/backgrounds/FaqPage/faqHeader.webp");
+    background-image: url("../../images/backgrounds/FaqPage/faqHeader.webp");
     z-index: 1;
 }
 

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="cs">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -12,7 +13,8 @@
     <!-- FACEBOOK / OPENGRAPH -->
     <meta property="og:url" content="https://prumkatournaments.eu" />
     <meta property="og:title" content="TURNAJE | Průmka Tournaments" />
-    <meta property="og:description" content="Největší e-sportová organizace pro střední školy v České a Slovenské republice." />
+    <meta property="og:description"
+        content="Největší e-sportová organizace pro střední školy v České a Slovenské republice." />
     <meta property="og:site_name" content="Průmka Tournaments" />
     <meta property="fb:app_id" content="3c0fa6" />
     <meta property="og:locale" content="cs_CZ" />
@@ -26,7 +28,8 @@
     <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <!-- CSS -->
     <link rel="stylesheet" href="css/tournamentPage/styles.css">
     <link rel="stylesheet" href="css/static/base.css">
@@ -37,281 +40,208 @@
     <script src="js/static/loader.js" defer></script>
     <script src="js/static/navbarDropdown.js" defer></script>
 </head>
+
 <body>
-<!-- Loader -->
-<div id="loader">
-    <img src="images/others/logo.png" alt="Logo" class="loader-logo">
-</div>
+    <!-- Loader -->
+    <div id="loader">
+        <img src="images/others/logo.png" alt="Logo" class="loader-logo">
+    </div>
 
-<!-- Header Section -->
-<div class="header-background">
-    <nav class="navbar">
-        <div class="nav-content">
-            <a href="index.html" class="logo">
-                <img src="images/others/logo.png" alt="Logo" class="nav-logo">
-                PRŮMKA TOURNAMENTS
-            </a>
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+    <!-- Header Section -->
+    <div class="header-background">
+        <nav class="navbar">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <img src="images/others/logo.png" alt="Logo" class="nav-logo">
+                    PRŮMKA TOURNAMENTS
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">DOMŮ</a></li>
+                    <li><a href="turnaje.html">TURNAJE</a></li>
+                    <li class="dropdown">
+                        <a href="#">O NÁS</a>
+                        <div class="dropdown-content">
+                            <a href="faq.html">FAQ</a>
+                            <a href="o_nas.html">O NÁS</a>
+                            <a href="kontakt.html">KONTAKT</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">DOKUMENTY</a>
+                        <div class="dropdown-content">
+                            <a href="pozvane_skoly.html">POZVANÉ ŠKOLY</a>
+                            <a href="dokumenty.html">SOUHLAS ZÁKONNÉHO ZÁSTUPCE</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">PRAVIDLA</a>
+                        <div class="dropdown-content">
+                            <a href="rules/CS2_Pravidla.html">CS2 Pravidla</a>
+                            <a href="rules/LoL_Pravidla.html">LoL Pravidla</a>
+                            <a href="rules/Valorant_Pravidla.html">Valorant Pravidla</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">OSTATNÍ...</a>
+                        <div class="dropdown-content">
+                            <a href="#">V blízké době...</a>
+                        </div>
+                    </li>
+                </ul>
             </div>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html">DOMŮ</a></li>
-                <li><a href="turnaje.html">TURNAJE</a></li>
-                <li class="dropdown">
-                    <a href="#">O NÁS</a>
-                    <div class="dropdown-content">
-                        <a href="faq.html">FAQ</a>
-                        <a href="o_nas.html">O NÁS</a>
-                        <a href="kontakt.html">KONTAKT</a>
-                    </div>
-                </li>
-                <li class="dropdown">
-                    <a href="#">DOKUMENTY</a>
-                    <div class="dropdown-content">
-                        <a href="pozvane_skoly.html">POZVANÉ ŠKOLY</a>
-                        <a href="dokumenty.html">SOUHLAS ZÁKONNÉHO ZÁSTUPCE</a>
-                    </div>
-                </li>
-                <li class="dropdown">
-                    <a href="#">PRAVIDLA</a>
-                    <div class="dropdown-content">
-                        <a href="rules/CS2_Pravidla.html">CS2 Pravidla</a>
-                        <a href="rules/LoL_Pravidla.html">LoL Pravidla</a>
-                        <a href="rules/Valorant_Pravidla.html">Valorant Pravidla</a>
-                    </div>
-                </li>
-                <li class="dropdown">
-                    <a href="#">OSTATNÍ...</a>
-                    <div class="dropdown-content">
-                        <a href="#">V blízké době...</a>
-                    </div>
-                </li>
-            </ul>
-        </div>
-    </nav>
+        </nav>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>TURNAJE</h1>
-            <p>Momentální i následující turnaje na jednom místě.</p>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>TURNAJE</h1>
+                <p>Momentální i následující turnaje na jednom místě.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Tournament Cards Section -->
+    <section class="tournaments">
+        <div class="tournaments-content">
+            <h2>MOMENTÁLNÍ TURNAJE</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-banner">
+                        <img src="images/banners/coming_soon.webp" alt="CS2 Tournament Banner" class="game-banner">
+                        <span class="status-tag upcoming">Nadcházející</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>V blízké době...</h3>
+                        <div class="game-tags">
+                            <span class="game-tag valorant">??</span>
+                            <span class="game-tag pc">??</span>
+                            <span class="game-tag team">???</span>
+                        </div>
+                        <div class="prize-pool-date">
+                            <div class="prize-pool">
+                                <i class="fas fa-trophy"></i>
+                                <span>Prize pool: <b>??,??? Kč</b></span>
+                                <div class="additional-prizes">
+                                    + Věcné ceny:
+                                    <ul>
+                                        <li>V blízké době...</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="date">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>??. ??. ????</span>
+                            </div>
+                        </div>
+                        <p>Tento turnaj se bude odehrávat v blízké době, zatím nevíme žádné informace</p>
+                        <div class="card-footer">
+                            <a href="https://dsc.gg/prumkatournaments" class="cta-button">VÍCE INFO</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-banner">
+                        <img src="images/banners/coming_soon.webp" alt="CS2 Tournament Banner" class="game-banner">
+                        <span class="status-tag upcoming">Nadcházející</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>V blízké době...</h3>
+                        <div class="game-tags">
+                            <span class="game-tag valorant">??</span>
+                            <span class="game-tag pc">??</span>
+                            <span class="game-tag team">???</span>
+                        </div>
+                        <div class="prize-pool-date">
+                            <div class="prize-pool">
+                                <i class="fas fa-trophy"></i>
+                                <span>Prize pool: <b>??,??? Kč</b></span>
+                                <div class="additional-prizes">
+                                    + Věcné ceny:
+                                    <ul>
+                                        <li>V blízké době...</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="date">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>??. ??. ????</span>
+                            </div>
+                        </div>
+                        <p>Tento turnaj se bude odehrávat v blízké době, zatím nevíme žádné informace</p>
+                        <div class="card-footer">
+                            <a href="https://dsc.gg/prumkatournaments" class="cta-button">VÍCE INFO</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-banner">
+                        <img src="images/banners/coming_soon.webp" alt="CS2 Tournament Banner" class="game-banner">
+                        <span class="status-tag upcoming">Nadcházející</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>V blízké době...</h3>
+                        <div class="game-tags">
+                            <span class="game-tag valorant">??</span>
+                            <span class="game-tag pc">??</span>
+                            <span class="game-tag team">???</span>
+                        </div>
+                        <div class="prize-pool-date">
+                            <div class="prize-pool">
+                                <i class="fas fa-trophy"></i>
+                                <span>Prize pool: <b>??,??? Kč</b></span>
+                                <div class="additional-prizes">
+                                    + Věcné ceny:
+                                    <ul>
+                                        <li>V blízké době...</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="date">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>??. ??. ????</span>
+                            </div>
+                        </div>
+                        <p>Tento turnaj se bude odehrávat v blízké době, zatím nevíme žádné informace</p>
+                        <div class="card-footer">
+                            <a href="https://dsc.gg/prumkatournaments" class="cta-button">VÍCE INFO</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
-</div>
-
-<!-- Tournament Cards Section -->
-<section class="tournaments">
-    <div class="tournaments-content">
-        <h2>MOMENTÁLNÍ TURNAJE</h2>
-        <div class="cards">
-
-            <div class="card">
-                <div class="card-banner">
-                    <img src="images/banners/cs2V2Tournament.webp" alt="CS2 Tournament Banner" class="game-banner">
-                    <span class="status-tag upcoming">Nadcházející</span>
-                </div>
-                <div class="card-content">
-                    <h3>CS2 2V2 ARENA CUP</h3>
-                    <div class="game-tags">
-                        <span class="game-tag cs2">CS2</span>
-                        <span class="game-tag pc">PC</span>
-                        <span class="game-tag team">2v2</span>
-                    </div>
-                    <div class="prize-pool-date">
-                        <div class="prize-pool">
-                            <i class="fas fa-trophy"></i>
-                            <span>Prize pool: <b>??,???? Kč</b></span>
-                            <div class="additional-prizes">
-                                + Věcné ceny:
-                                <ul>
-                                    <li>V blízké době...</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>16. 12. 2025</span>
-                        </div>
-                    </div>
-                    <p>Druhý turnaj pod organizací Průmka Tournaments. Jednoduchý 2V2 turnaje v podobě BO1 & BO3 pavouka</p>
-                    <div class="card-footer">
-                        <a href="https://dsc.gg/prumkatournaments" class="cta-button">VÍCE INFO</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-banner">
-                    <img src="images/banners/lol_aram_cup.webp" alt="CS2 Tournament Banner" class="game-banner">
-                    <span class="status-tag upcoming">Nadcházející</span>
-                </div>
-                <div class="card-content">
-                    <h3>LoL Aram Cup</h3>
-                    <div class="game-tags">
-                        <span class="game-tag lol">LoL</span>
-                        <span class="game-tag pc">PC</span>
-                        <span class="game-tag team">5v5</span>
-                    </div>
-                    <div class="prize-pool-date">
-                        <div class="prize-pool">
-                            <i class="fas fa-trophy"></i>
-                            <span>Prize pool: <b>??,??? Kč</b></span>
-                            <div class="additional-prizes">
-                                + Věcné ceny:
-                                <ul>
-                                    <li>V blízké době...</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>11. 12. 2025</span>
-                        </div>
-                    </div>
-                    <p>Letní mini LoL turnaj v módu ARAM s kapacitou 18 týmů v podobě BO3 pavouka</p>
-                    <div class="card-footer">
-                        <a href="https://dsc.gg/prumkatournaments" class="cta-button">VÍCE INFO</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-banner">
-                    <img src="images/banners/valorant_twisten_cup.webp" alt="CS2 Tournament Banner" class="game-banner">
-                    <span class="status-tag upcoming">Nadcházející</span>
-                </div>
-                <div class="card-content">
-                    <h3>Valorant Twisten Cup</h3>
-                    <div class="game-tags">
-                        <span class="game-tag valorant">Valorant</span>
-                        <span class="game-tag pc">PC</span>
-                        <span class="game-tag team">5v5</span>
-                    </div>
-                    <div class="prize-pool-date">
-                        <div class="prize-pool">
-                            <i class="fas fa-trophy"></i>
-                            <span>Prize pool: <b>??,??? Kč</b></span>
-                            <div class="additional-prizes">
-                                + Věcné ceny:
-                                <ul>
-                                    <li>V blízké době...</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>16. 1. 2026</span>
-                        </div>
-                    </div>
-                    <p>Podzimní turnaj ve spolupráci s Twisten Foundation</p>
-                    <div class="card-footer">
-                        <a href="https://dsc.gg/prumkatournaments" class="cta-button">VÍCE INFO</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-banner">
-                    <img src="images/banners/cs2_new_beginning_cup.webp" alt="CS2 Tournament Banner" class="game-banner">
-                    <span class="status-tag completed">Skončil</span>
-                </div>
-                <div class="card-content">
-                    <h3>CS2 New beginning cup</h3>
-                    <div class="game-tags">
-                        <span class="game-tag cs2">CS2</span>
-                        <span class="game-tag pc">PC</span>
-                        <span class="game-tag team">5v5</span>
-                    </div>
-                    <div class="prize-pool-date">
-                        <div class="prize-pool">
-                            <i class="fas fa-trophy"></i>
-                            <span>Prize pool: <b>12,000 Kč</b></span>
-                            <div class="additional-prizes">
-                                + Věcné ceny:
-                                <ul>
-                                    <li>Twisten Foundation merch</li>
-                                    <li>MVPEsports.cz Poukazy</li>
-                                    <li>Herní klávesnice C-TECH Morpheus GKB-11</li>
-                                    <li>CANS.COM & LOOT.CZ Předměty</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>16. 3. 2025</span>
-                        </div>
-                    </div>
-                    <p>První turnaj pod organizací Průmka Tournaments. Jednoduchý 5V5 turnaje v podobě BO1 & BO3 pavouka</p>
-                    <div class="card-footer">
-                        <a href="tournaments/cs2_tournament.html" class="cta-button">VÍCE INFO</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-banner">
-                    <img src="images/banners/coming_soon.webp" alt="CS2 Tournament Banner" class="game-banner">
-                    <span class="status-tag upcoming">Nadcházející</span>
-                </div>
-                <div class="card-content">
-                    <h3>V blízké době...</h3>
-                    <div class="game-tags">
-                        <span class="game-tag valorant">??</span>
-                        <span class="game-tag pc">??</span>
-                        <span class="game-tag team">???</span>
-                    </div>
-                    <div class="prize-pool-date">
-                        <div class="prize-pool">
-                            <i class="fas fa-trophy"></i>
-                            <span>Prize pool: <b>??,??? Kč</b></span>
-                            <div class="additional-prizes">
-                                + Věcné ceny:
-                                <ul>
-                                    <li>V blízké době...</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>??. ??. 2026</span>
-                        </div>
-                    </div>
-                    <p>Tento turnaj se bude odehrávat v blízké době, zatím nevíme žádné informace</p>
-                    <div class="card-footer">
-                        <a href="https://dsc.gg/prumkatournaments" class="cta-button">VÍCE INFO</a>
-                    </div>
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-left">
+            <!-- Průmka Tournaments Logo -->
+            <img src="images/others/logo.png" alt="Průmka Tournaments Logo" class="footer-logo">
+            <div class="footer-text-container">
+                <span class="footer-text">PRŮMKA TOURNAMENTS</span>
+                <div class="footer-sub">
+                    <a href="https://zyradesign.cz" target="_blank" class="footer-link">Made with 💖 by
+                        ZyraDesign.cz</a>
                 </div>
             </div>
         </div>
-    </div>
-</section>
-<!-- Footer Section -->
-<footer>
-    <div class="footer-left">
-        <!-- Průmka Tournaments Logo -->
-        <img src="images/others/logo.png" alt="Průmka Tournaments Logo" class="footer-logo">
-        <div class="footer-text-container">
-            <span class="footer-text">PRŮMKA TOURNAMENTS</span>
-            <div class="footer-sub">
-                <a href="https://zyradesign.cz" target="_blank" class="footer-link">Made with 💖 by ZyraDesign.cz</a>
+        <div class="footer-right">
+            <span class="footer-text">BUĎTE S NÁMI</span>
+            <div class="footer-icons">
+                <a href="https://instagram.com/prumkatournaments" target="_blank" class="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://dsc.gg/prumkatournaments" target="_blank" class="discord">
+                    <i class="fab fa-discord"></i>
+                </a>
+                <a href="https://twitch.tv/prumka_tournaments" target="_blank" class="twitch">
+                    <i class="fab fa-twitch"></i>
+                </a>
             </div>
         </div>
-    </div>
-    <div class="footer-right">
-        <span class="footer-text">BUĎTE S NÁMI</span>
-        <div class="footer-icons">
-            <a href="https://instagram.com/prumkatournaments" target="_blank" class="instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://dsc.gg/prumkatournaments" target="_blank" class="discord">
-                <i class="fab fa-discord"></i>
-            </a>
-            <a href="https://twitch.tv/prumka_tournaments" target="_blank" class="twitch">
-                <i class="fab fa-twitch"></i>
-            </a>
-        </div>
-    </div>
-</footer>
+    </footer>
 </body>
+
 </html>

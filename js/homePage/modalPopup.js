@@ -1,44 +1,48 @@
 document.addEventListener('DOMContentLoaded', function() {
-    const modal = document.getElementById('announcement-modal');
+    const modal   = document.getElementById('announcement-modal');
+    const overlay = document.getElementById('announcement-overlay');
     const closeBtn = document.getElementById('announcement-close');
-    const tab = document.getElementById('announcement-tab');
+    const tab      = document.getElementById('announcement-tab');
     const expandBtn = document.getElementById('tab-expand');
 
-    // Check if already closed
-    const wasClosed = localStorage.getItem('announcementClosed');
+    function openModal() {
+        modal.classList.add('active');
+        if (overlay) overlay.classList.add('active');
+        tab.classList.add('hidden');
+        tab.classList.remove('pulse');
+    }
+
+    function closeModal(remember) {
+        modal.classList.remove('active');
+        if (overlay) overlay.classList.remove('active');
+        tab.classList.remove('hidden');
+        tab.classList.add('pulse');
+        if (remember) localStorage.setItem('announcementClosed', 'true');
+    }
 
     // Show modal or tab based on previous state
+    const wasClosed = localStorage.getItem('announcementClosed');
     if (!wasClosed) {
-        modal.classList.add('active');
-        tab.classList.add('hidden');
+        openModal();
     } else {
-        modal.classList.remove('active');
         tab.classList.remove('hidden');
         tab.classList.add('pulse');
     }
 
-    // Close modal
+    // Close button
     closeBtn.addEventListener('click', function() {
-        modal.classList.remove('active');
-        tab.classList.remove('hidden');
-        tab.classList.add('pulse');
-        localStorage.setItem('announcementClosed', 'true');
+        closeModal(true);
     });
 
     // Expand from tab
     expandBtn.addEventListener('click', function() {
-        modal.classList.add('active');
-        tab.classList.add('hidden');
-        tab.classList.remove('pulse');
+        openModal();
     });
 
-    // Close when clicking outside (desktop only)
-    modal.addEventListener('click', function(e) {
-        if (e.target === modal) {
-            modal.classList.remove('active');
-            tab.classList.remove('hidden');
-            tab.classList.add('pulse');
-            localStorage.setItem('announcementClosed', 'true');
-        }
-    });
+    // Close when clicking overlay
+    if (overlay) {
+        overlay.addEventListener('click', function() {
+            closeModal(true);
+        });
+    }
 });
